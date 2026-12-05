@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Hey! It's Laura</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Literata:opsz,wght@7..72,300;7..72,400&display=swap" rel="stylesheet">
+<style>
+  :root { --rust:#b55434; --cream:#fcf5e5; --cream-deep:#faeccd; --ink:#2a2420; --muted:#6f645b; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--cream); color: var(--ink); }
+  body { font-family: "Geist Mono", ui-monospace, monospace; font-weight: 500; font-size: 15px;
+         line-height: 1.5; min-height: 100dvh; display: flex; justify-content: center;
+         padding: max(28px, env(safe-area-inset-top)) 22px 40px; }
+  main { width: 100%; max-width: 420px; min-width: 0; }
+  h1 { font-family: "Literata", Georgia, serif; font-weight: 300; font-size: 34px; line-height: 1.15;
+       margin: 8px 0 6px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 26px; font-size: 14px; }
+  label { display: block; font-size: 13px; color: var(--muted); margin: 0 0 6px; }
+  .field { margin-bottom: 16px; }
+  .row { display: flex; gap: 12px; }
+  .row .field { flex: 1; min-width: 0; }
+  input, textarea { width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: #fff;
+       border: 1px solid #e3d6bd; border-radius: 10px; padding: 12px 13px; outline: none;
+       -webkit-appearance: none; }
+  input:focus, textarea:focus { border-color: var(--rust); box-shadow: 0 0 0 3px rgba(181,84,52,.15); }
+  textarea { min-height: 96px; resize: vertical; }
+  .count { text-align: right; font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  button, .btn { display: block; width: 100%; text-align: center; text-decoration: none; font: inherit;
+       font-size: 16px; font-weight: 500; color: #fff; background: var(--rust); border: 0;
+       border-radius: 999px; padding: 15px 18px; cursor: pointer; margin-top: 8px; }
+  button[disabled] { opacity: .6; cursor: default; }
+  .btn svg { width: 18px; height: 18px; vertical-align: -3px; margin-right: 8px; }
+  .fine { font-size: 12px; color: var(--muted); text-align: center; margin-top: 14px; }
+  .err { color: var(--rust); font-size: 13px; margin-top: 10px; min-height: 1em; text-align: center; }
+  #done { display: none; }
+  #done .sub { margin-bottom: 22px; }
+</style>
+</head>
+<body>
+<main>
+
+  <section id="form-view">
+    <h1>Hey! It's Laura.</h1>
+    <p class="sub">Drop your info and I'll send an email to both of us so we don't lose each other.</p>
+
+    <form id="intro" novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="first">First name</label>
+          <input id="first" name="first" autocomplete="given-name" autocapitalize="words" maxlength="60" required>
+        </div>
+        <div class="field">
+          <label for="last">Last name</label>
+          <input id="last" name="last" autocomplete="family-name" autocapitalize="words" maxlength="60" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" inputmode="email" autocomplete="email"
+               autocapitalize="off" spellcheck="false" maxlength="120" required>
+      </div>
+      <div class="field">
+        <label for="note">What do you want me to remember about you?</label>
+        <textarea id="note" name="note" maxlength="300"></textarea>
+        <div class="count"><span id="left">300</span> left</div>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="website">Leave this empty</label>
+        <input id="website" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <button id="go" type="submit">Send it</button>
+      <div class="err" id="err" role="alert"></div>
+      <p class="fine">This only sends us both an email. No newsletter.</p>
+    </form>
+  </section>
+
+  <section id="done" aria-live="polite">
+    <h1>Done! Check your inbox.</h1>
+    <p class="sub">One more tap so we're connected on LinkedIn too.</p>
+    <a class="btn" href="https://www.linkedin.com/in/lseelinger/" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>Connect with me on LinkedIn
+    </a>
+  </section>
+
+</main>
+<script>
+  // Apps Script web app /exec URL. Blank = nothing is sent (safe for local testing).
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbzCcM5r5YDbtm_tLNUWi5YcTgdphbCakqzJQsObTw2S6EONQaFaarZgLD_4yrI5XQw7Xg/exec";
+
+  var form = document.getElementById("intro"), go = document.getElementById("go"),
+      err = document.getElementById("err"), note = document.getElementById("note"),
+      left = document.getElementById("left");
+
+  note.addEventListener("input", function () { left.textContent = 300 - note.value.length; });
+
+  function show(msg) { err.textContent = msg; }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    show("");
+    var d = new URLSearchParams();
+    ["first", "last", "email", "note", "website"].forEach(function (k) {
+      d.append(k, form.elements[k].value.trim());
+    });
+    if (!d.get("first") || !d.get("last")) return show("Need your first and last name.");
+    if (!/^[^\s@,;<>]+@[^\s@,;<>]+\.[a-z]{2,}$/i.test(d.get("email"))) return show("That email doesn't look right.");
+
+    go.disabled = true; go.textContent = "Sending...";
+
+    if (!ENDPOINT) { console.log("[test] would send:", d.toString()); return finish(); }
+
+    fetch(ENDPOINT, { method: "POST", body: d })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res.ok) return finish();
+        go.disabled = false; go.textContent = "Send it";
+        show(res.error === "busy" ? "Too many at once. Give it a minute and try again."
+                                  : "That didn't go through. Try again?");
+      })
+      .catch(function () {
+        // Usually a CORS read failure after Apps Script already ran. Re-send blind; the backend
+        // ignores a repeat of the same email for 10 minutes, so this can't double-send.
+        fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: d }).then(finish, function () {
+          go.disabled = false; go.textContent = "Send it";
+          show("No signal? Try again in a sec.");
+        });
+      });
+  });
+
+  function finish() {
+    document.getElementById("form-view").style.display = "none";
+    document.getElementById("done").style.display = "block";
+    window.scrollTo(0, 0);
+  }
+</script>
+</body>
+</html>
