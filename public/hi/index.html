@@ -120,21 +120,21 @@
 
     if (!ENDPOINT) { console.log("[test] would send:", d.toString()); return finish(); }
 
+    // Only a real {"ok":true} from the script shows the Done screen. A crashed script returns an
+    // HTML error page (not JSON), which lands in catch and shows an error -- never a fake "Done!".
     fetch(ENDPOINT, { method: "POST", body: d })
-      .then(function (r) { return r.json(); })
-      .then(function (res) {
+      .then(function (r) { return r.text(); })
+      .then(function (t) {
+        var res;
+        try { res = JSON.parse(t); } catch (x) { res = { ok: false, error: "script" }; }
         if (res.ok) return finish();
         go.disabled = false; go.textContent = "Send it";
         show(res.error === "busy" ? "Too many at once. Give it a minute and try again."
                                   : "That didn't go through. Try again?");
       })
       .catch(function () {
-        // Usually a CORS read failure after Apps Script already ran. Re-send blind; the backend
-        // ignores a repeat of the same email for 10 minutes, so this can't double-send.
-        fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: d }).then(finish, function () {
-          go.disabled = false; go.textContent = "Send it";
-          show("No signal? Try again in a sec.");
-        });
+        go.disabled = false; go.textContent = "Send it";
+        show("No signal? Try again in a sec.");
       });
   });
 
