@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI Visibility, Explained · Laura Seelinger · December AI Sprint 2026</title>
+<meta name="description" content="Slides from Laura Seelinger’s December AI Sprint session on what AI visibility is, how it differs from traditional search and where AI gets its information about your brand.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@1,800&family=Geist+Mono:wght@400;500;700&family=Literata:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{overflow-x:hidden;background:#fcf5e5;color:#2b2420;font-family:'Geist Mono','Courier New',monospace}
+header{max-width:1100px;margin:0 auto;padding:56px 16px 24px}
+header .kicker{font-family:'Besley',Georgia,serif;font-style:italic;font-weight:800;color:#b55434;font-size:18px}
+header h1{font-family:'Literata',Georgia,serif;font-weight:300;font-size:clamp(32px,5vw,52px);line-height:1.1;margin:12px 0}
+header p{font-size:15px;line-height:1.6;color:#5a4e46;max-width:760px}
+header a{color:#b55434}
+main{max-width:1100px;margin:0 auto;padding:8px 16px 64px;display:flex;flex-direction:column;gap:24px}
+.frame{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:10px;box-shadow:0 2px 14px rgba(43,36,32,.18)}
+.slide{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.slide>section{position:relative;width:1920px;height:1080px}
+footer{max-width:1100px;margin:0 auto;padding:0 16px 56px;font-size:14px;color:#6e625a}
+footer a{color:#b55434}
+/* deck styles, scoped to the slides */
+.slide section{padding:128px;background:#fcf5e5;color:#2b2420;font-family:'Geist Mono','Courier New',monospace;display:flex;flex-direction:column;gap:48px}
+.slide section.has-source{padding:128px 128px 160px}
+.slide section.ink{background:#2b2420;color:#fcf5e5;justify-content:center}
+.slide section.rust{background:#b55434;color:#fcf5e5}
+.slide .eyebrow{font-family:'Besley',Georgia,serif;font-style:italic;font-weight:800;font-size:32px;color:#b55434}
+.slide .ink .eyebrow{color:#ffbe9f}
+.slide .rust .eyebrow{color:#fcf5e5}
+.slide h1{font-family:'Literata',Georgia,serif;font-weight:300;font-size:120px;line-height:1.05}
+.slide h2{font-family:'Literata',Georgia,serif;font-weight:300;font-size:72px;line-height:1.1}
+.slide h3{font-family:'Literata',Georgia,serif;font-weight:400;font-size:40px;line-height:1.15;color:#2b2420}
+.slide .lede{font-size:32px;line-height:1.45;color:#5a4e46}
+.slide .ink .lede{color:#e8dcc4}
+.slide .ink .lede.accent{color:#ffbe9f}
+.slide .statement{font-family:'Literata',Georgia,serif;font-weight:300;font-size:56px;line-height:1.3;color:#2b2420}
+.slide .body{font-size:28px;line-height:1.45;color:#5a4e46}
+.slide .cards{display:grid;gap:24px}
+.slide .c3{grid-template-columns:repeat(3,1fr)}
+.slide .card{background:#faeccd;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:16px;animation:rise .5s ease-out both}
+.slide .card .body{color:#2b2420}
+.slide .cards>.card:nth-child(2),.slide .cards>.stack:nth-child(2) .card{animation-delay:.12s}
+.slide .cards>.card:nth-child(3),.slide .cards>.stack:nth-child(3) .card{animation-delay:.24s}
+.slide .cards>.card:nth-child(n+4){animation-delay:.36s}
+.slide .source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:#6e625a}
+.slide .source a{color:inherit}
+.slide .compare{width:100%;border-collapse:collapse}
+.slide .compare th{font-family:'Literata',Georgia,serif;font-weight:400;font-size:40px;text-align:left;padding:20px 28px;color:#2b2420;background:#7f9ea9}
+.slide .compare th:nth-child(2){background:#8f3f24;color:#fcf5e5}
+.slide .compare td{font-size:28px;line-height:1.4;padding:18px 28px;color:#2b2420;background:#c9d8dd;border-bottom:2px solid #a3bbc3;width:50%}
+.slide .compare td:nth-child(2){background:#a84c2e;color:#fcf5e5;border-bottom:2px solid #8f3f24}
+.slide .compare b{font-weight:700;color:#2b2420}
+.slide .compare td:nth-child(2) b{color:#fcf5e5}
+.slide .body b{font-weight:700;color:#2b2420}
+.slide .irows{display:flex;flex-direction:column;gap:20px}
+.slide .irow{display:flex;gap:20px;align-items:flex-start}
+.slide .irow svg{width:40px;height:40px;flex:none}
+.slide .irow .itxt{font-size:28px;line-height:1.35;color:#2b2420}
+.slide .irow .itxt b{font-weight:700}
+.slide .irow .stat{font-family:'Literata',Georgia,serif;font-weight:600;font-size:32px;line-height:1.1;color:#b55434;width:140px;flex:none}
+.slide .nums{display:flex;gap:64px;flex:1;align-items:center}
+.slide .num{flex:1;display:flex;flex-direction:column;gap:16px;animation:rise .5s ease-out both}
+.slide .num:nth-child(2){animation-delay:.15s}
+.slide .num:nth-child(3){animation-delay:.3s}
+.slide .num .big{font-family:'Literata',Georgia,serif;font-weight:300;font-size:240px;line-height:1;color:#b55434}
+.slide .num .big.mid{color:#6e625a}
+.slide .num .big.dark{color:#2b2420}
+.slide .num .body{font-size:36px}
+.slide .stack{display:flex;flex-direction:column;gap:24px}
+.slide .row{display:flex;justify-content:space-between;align-items:baseline;gap:24px;font-size:28px;line-height:1.5;color:#2b2420}
+.slide .row .pct{font-family:'Literata',Georgia,serif;font-weight:600;font-size:36px;color:#b55434}
+.slide .grid9 .card{padding:28px 32px;gap:8px;justify-content:center}
+.slide .prompt{background:#fcf5e5;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:16px;animation:rise .5s ease-out both}
+.slide .prompt:nth-child(2){animation-delay:.12s}
+.slide .prompt:nth-child(3){animation-delay:.24s}
+.slide .prompt .n{font-family:'Besley',Georgia,serif;font-style:italic;font-weight:800;font-size:32px;color:#b55434}
+.slide .prompt .q{font-family:'Literata',Georgia,serif;font-weight:400;font-size:36px;line-height:1.3;color:#2b2420}
+.slide .rust .lede{color:#fcf5e5}
+.slide .card .n{font-family:'Besley',Georgia,serif;font-style:italic;font-weight:800;font-size:32px;color:#b55434}
+.slide .intro{font-family:'Literata',Georgia,serif;font-weight:300;font-size:44px;line-height:1.3;color:#2b2420}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.slide .card,.slide .num,.slide .prompt{animation:none}
+</style>
+</head>
+<body>
+<header>
+<p class="kicker">december ai sprint · december 9, 2026 · virtual</p>
+<h1>AI visibility, explained</h1>
+<p>How AI decides what to say about your brand. Slides from my session in Ryan Schuetter’s December AI Sprint. <a href="/speaking">More talks</a> · <a href="/contact?topic=speaking#note">Invite me to speak</a></p>
+</header>
+<main>
+<div class="frame" aria-label="Slide 1 of 9"><div class="slide"><section id="cover" class="ink" data-transition="fade">
+<p class="eyebrow">december ai sprint</p>
+<h1>AI visibility, explained</h1>
+<p class="lede">How AI decides what to say about your brand</p>
+<p class="lede accent">Laura Seelinger · Founder, LSX Partners</p>
+</section></div></div>
+<div class="frame" aria-label="Slide 2 of 9"><div class="slide"><section id="about" data-transition="fade">
+<p class="eyebrow">about me</p>
+<h2>Hi, I’m Laura</h2>
+<div class="cards c3">
+<div class="card"><h3>Over 15 years in marketing</h3><p class="body">Agency and corporate, including a Fortune 20 company.&nbsp;</p></div>
+<div class="card"><h3>Founder, LSX Partners</h3><p class="body">I help brands get cited accurately by AI.</p></div>
+<div class="card"><h3>On stage</h3><p class="body">Great Lakes AI Week, Cincinnati AI Week, Atlanta AI Week and Eastern Illinois University.</p></div>
+</div>
+</section></div></div>
+<div class="frame" aria-label="Slide 3 of 9"><div class="slide"><section id="what" data-transition="fade">
+<p class="eyebrow">ai visibility 101</p>
+<h2>What is AI visibility?</h2>
+<p class="intro">How AI engines like ChatGPT, Gemini, Perplexity, Claude and Google’s AI Overviews talk about your brand. It comes down to three things:</p>
+<div class="cards c3">
+<div class="card"><p class="n">01</p><h3>How often they mention your brand</h3></div>
+<div class="card"><p class="n">02</p><h3>What they say about it</h3></div>
+<div class="card"><p class="n">03</p><h3>Which sources they pull from</h3></div>
+</div>
+<p class="lede">AEO (answer engine optimization) and GEO (generative engine optimization) are the work of improving it.</p>
+</section></div></div>
+<div class="frame" aria-label="Slide 4 of 9"><div class="slide"><section id="different" data-transition="fade">
+<p class="eyebrow">ai visibility 101</p>
+<h2>How it’s different from traditional search</h2>
+<table class="compare">
+<tr><th>Traditional search</th><th>AI search</th></tr>
+<tr><td>A <b>ranked list of links</b></td><td><b>One written answer</b></td></tr>
+<tr><td><b>Short keyword</b> phrases</td><td><b>Full questions</b> describing a situation</td></tr>
+<tr><td>Buyers <b>click through</b> to your site</td><td>Buyers often get what they need <b>without clicking</b></td></tr>
+<tr><td><b>Your website</b> does most of the work</td><td><b>Sources you don’t own</b> carry most of the weight</td></tr>
+<tr><td>You track <b>rankings and traffic</b></td><td>You track <b>mentions, citations and accuracy</b></td></tr>
+</table>
+<p class="body">AI also runs its own background searches to build each answer (<b>grounding searches</b>), and they don’t show up in keyword tools like Semrush.</p>
+</section></div></div>
+<div class="frame" aria-label="Slide 5 of 9"><div class="slide"><section id="why" class="has-source" data-transition="fade">
+<p class="eyebrow">ai visibility 101</p>
+<h2>Why brands need to care</h2>
+<div class="cards c3">
+<div class="card"><h3>Buyers ask AI first</h3><div class="irows"><div class="irow"><svg stroke="#b55434" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-label="Speech bubble"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 3 11.5 8.5 8.5 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5z"/></svg><p class="itxt">They <b>describe their problem</b></p></div><div class="irow"><svg stroke="#b55434" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-label="List"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><p class="itxt">AI hands them a shortlist</p></div><div class="irow"><svg stroke="#b55434" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-label="Website"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><p class="itxt">Before they ever reach your site</p></div></div></div>
+<div class="card"><h3>AI can get you wrong</h3><div class="irows"><div class="irow"><svg stroke="#b55434" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-label="Price tag"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/></svg><p class="itxt">Outdated pricing</p></div><div class="irow"><svg stroke="#b55434" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-label="Clock"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p class="itxt">Old positioning</p></div><div class="irow"><svg stroke="#b55434" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-label="Box"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg><p class="itxt">Discontinued products</p></div><div class="irow"><svg stroke="#b55434" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-label="Warning"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><p class="itxt"><b>All shown in the answer as fact</b></p></div></div></div>
+<div class="card"><h3>Leaders know it, few act on it</h3><div class="irows"><div class="irow"><p class="stat">80%+</p><p class="itxt">of 400 CMOs said knowing what AI says is paramount</p></div><div class="irow"><p class="stat">Half</p><p class="itxt">took action</p></div><div class="irow"><p class="stat">A third</p><p class="itxt">of those used what they learned</p></div></div></div>
+</div>
+<p class="source">Source: Salesforce CMO Erin Oles on <a href="https://podcasts.apple.com/us/podcast/your-marketing-playbook-expired-last-week-ft-erin-oles/id1336484262?i=1000798753297">Adweek’s Marketing Vanguard</a>, October 2026</p>
+</section></div></div>
+<div class="frame" aria-label="Slide 6 of 9"><div class="slide"><section id="where" class="has-source" data-transition="fade">
+<p class="eyebrow">the mechanics</p>
+<h2>Where AI gets its information</h2>
+<div class="nums">
+<div class="num"><p class="big">6%</p><p class="body">of what AI cites comes from a brand’s own website</p></div>
+<div class="num"><p class="big mid">7%</p><p class="body">comes from competitor websites</p></div>
+<div class="num"><p class="big dark">87%</p><p class="body">comes from third-party sources</p></div>
+</div>
+<p class="source">Source: <a href="https://scrunch.com/labs/citation-dynamics/">Scrunch Labs, Citation Dynamics</a> (442M+ AI citations, December 2025 to March 2026)</p>
+</section></div></div>
+<div class="frame" aria-label="Slide 7 of 9"><div class="slide"><section id="grid" data-transition="fade">
+<p class="eyebrow">the mechanics</p>
+<h2>Where AI reads about your brand</h2>
+<div class="cards c3 grid9" style="flex:1">
+<div class="card"><h3>Community forums</h3><p class="body">Reddit, Quora and niche boards</p></div>
+<div class="card"><h3>Reviews</h3><p class="body">Review sites, retailer reviews and complaint sites</p></div>
+<div class="card"><h3>Retailer listings</h3><p class="body">Product pages on Amazon, Walmart and Target</p></div>
+<div class="card"><h3>Press and news</h3><p class="body">Old press releases and the coverage they created</p></div>
+<div class="card"><h3>Partner pages</h3><p class="body">Distributors, resellers and integrations</p></div>
+<div class="card"><h3>Directories</h3><p class="body">Listings, app stores and profiles</p></div>
+<div class="card"><h3>YouTube</h3><p class="body">Reviews, how-tos and comparisons</p></div>
+<div class="card"><h3>Roundups</h3><p class="body">“Best of” lists and comparisons</p></div>
+<div class="card"><h3>Competitors</h3><p class="body">Their spec sheets and claims about you</p></div>
+</div>
+</section></div></div>
+<div class="frame" aria-label="Slide 8 of 9"><div class="slide"><section id="try" class="rust" data-transition="fade">
+<p class="eyebrow">your turn</p>
+<h2>Try this on your own brand</h2>
+<div class="cards c3">
+<div class="prompt"><p class="n">01</p><p class="q">“What is [your brand] known for?”</p></div>
+<div class="prompt"><p class="n">02</p><p class="q">“What’s the best [what you sell] for [your buyer’s situation]?”</p></div>
+<div class="prompt"><p class="n">03</p><p class="q">“[Your brand] vs. [competitor]: which should I choose?”</p></div>
+</div>
+<p class="lede">Then look at which sources it cites and whether any of them are outdated. Ask in ChatGPT, Gemini and Perplexity, because the answers won’t match.</p>
+</section></div></div>
+<div class="frame" aria-label="Slide 9 of 9"><div class="slide"><section id="questions" class="ink" data-transition="fade">
+<p class="eyebrow">december ai sprint</p>
+<h1>Questions?</h1>
+<p class="lede accent">Laura Seelinger · lsxpartners.com · linkedin.com/in/lseelinger</p>
+</section></div></div>
+</main>
+<footer>Laura Seelinger · Founder, <a href="/">LSX Partners</a></footer>
+<script>
+function fit(){document.querySelectorAll('.frame').forEach(function(f){f.firstElementChild.style.transform='scale('+(f.clientWidth/1920)+')'})}
+addEventListener('resize',fit);addEventListener('load',fit);fit();
+</script>
+</body>
+</html>
