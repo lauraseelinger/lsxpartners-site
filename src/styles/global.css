@@ -98,6 +98,43 @@ strong { font-weight: 600; }
 .post--sectioned .post-section > h2:first-child { border-top: 0; margin-top: 0; padding-top: 0.3rem; }
 .post__body h2 strong, .post__body h3 strong { font-weight: inherit; }
 .post__body h3 { font-family: var(--font-heading); font-size: 1.35rem; color: var(--rust); margin-top: var(--space-4); }
+
+/* Collapsible reference block for long guides: <details class="deep-dive"><summary><h3>…</h3></summary> … </details>.
+   The heading stays a real h3/h4 inside <summary> so the outline and AI extraction keep it. */
+.post__body .deep-dive {
+  background: var(--cream); border: 1px solid var(--color-border); border-radius: 12px;
+  padding: 0 var(--space-3); transition: border-color 0.15s ease;
+}
+.post__body .deep-dive + .deep-dive { margin-top: var(--space-1); }
+.post__body .deep-dive:hover, .post__body .deep-dive[open] { border-color: color-mix(in srgb, var(--rust) 45%, transparent); }
+.post__body .deep-dive > summary {
+  cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between;
+  gap: var(--space-2); padding: 0.85rem 0;
+}
+.post__body .deep-dive > summary::-webkit-details-marker { display: none; }
+.post__body .deep-dive > summary > :is(h3, h4) { margin: 0; font-size: 1.15rem; line-height: 1.3; color: var(--brown); }
+.post__body .deep-dive > summary::after {
+  content: "+"; flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; display: grid; place-items: center;
+  background: color-mix(in srgb, var(--rust) 12%, transparent); color: var(--rust); font-size: 1.2rem; line-height: 1; font-weight: 700;
+}
+.post__body .deep-dive[open] > summary::after { content: "–"; }
+.post__body .deep-dive[open] > summary > :is(h3, h4) { color: var(--rust); }
+.post__body .deep-dive > :not(summary) { margin-top: 0; margin-bottom: var(--space-3); }
+
+/* "The short version" — skimmer summary at the top of a guide step */
+.post__body .step-short {
+  background: var(--cream); border-radius: 12px; padding: var(--space-2) var(--space-3);
+  border: 1px dashed color-mix(in srgb, var(--rust) 40%, transparent);
+}
+.post__body .step-short__label {
+  margin: 0 0 0.3rem; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-text-muted); font-weight: 700;
+}
+.post__body .step-short ul { margin: 0; }
+.post__body .step-short li { font-size: 1.02rem; }
+
+.post__body .back-to-steps { text-align: right; font-size: var(--text-sm); margin-bottom: 0; }
+.post__body .back-to-steps a { text-decoration: none; }
+#steps { scroll-margin-top: var(--space-4); }
 .post__body a { color: var(--rust); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
 .post__body a:hover { text-decoration-thickness: 2px; }
 .post__body strong { color: color-mix(in srgb, var(--brown) 92%, #000); }
