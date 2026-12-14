@@ -35,6 +35,8 @@ AEO (answer engine optimization) and GEO (generative engine optimization) are tw
 
 ## Are they looking at your whole AI brand identity?
 
+A good AEO agency starts with everything AI says about your brand and where it's getting that information from.
+
 AI doesn't take your brand's word for it. It forms an identity for your brand based on what the ENTIRE internet has decided you are. Reviews, Reddit threads, comparison articles, even the outdated bio on a dormant social profile all get a say.
 
 Before anyone starts pitching placements, they should have the full picture.
@@ -50,7 +52,7 @@ That brand identity picture is what decides which third-party sites are worth yo
 
 ## How often should an AEO agency track your brand?
 
-To do that, you need proper tracking. My retainer clients are set up for daily prompt tracking, so we can see exactly how they show up on each engine and how they compare to their competitors.
+An AEO agency should track your brand every day, on every engine your buyers use. My retainer clients are set up for daily prompt tracking, so we can see exactly how they show up on each engine and how they compare to their competitors.
 
 Daily matters because AI answers move around a LOT more than people expect.
 
@@ -70,6 +72,8 @@ Daily matters because AI answers move around a LOT more than people expect.
 - Telling you what each pattern means for what your team publishes or fixes next
 
 ## Are they tracking your competitors too?
+
+They should be, and on the same questions they track for you.
 
 Your visibility number doesn't mean much on its own. You need to see it next to the brands your buyers are actually comparing you to, on the same questions and the same days, engine by engine, or you have no idea who AI is recommending when it isn't recommending you.
 
@@ -93,6 +97,8 @@ You only catch that by tracking every competitor engine by engine.
 
 ## What should an AI visibility report actually change?
 
+A good AI visibility report tells your team what to publish or fix next, and why.
+
 The daily tracking creates a solid report that informs the next round of content priorities. Whether that's weekly, bi-weekly or monthly, the report should change what your team does next. If it's just a page of numbers going up and down, somebody on your team still has to figure out what to do about it, meaning you still have to fill the "strategist" role even though you're paying one!
 
 Your AI visibility report should explain what the numbers mean:
@@ -115,6 +121,8 @@ And leadership needs their own version. I include a custom leadership dashboard,
 
 ## Where do their prompts come from?
 
+The prompts worth tracking come from real buyer research.
+
 Most of the surface-level work I see falls apart right here. If the prompt list came out of a brainstorm in a conference room, you're tracking the questions your team THINKS buyers ask. Buyers using AI describe their whole situation in their own words, sometimes across an entire conversation, and a brainstormed list rarely sounds anything like that.
 
 And the audience intelligence engines I have set up continue to provide buyer insights and conversational patterns. I pull from the places buyers actually talk, like Reddit threads, reviews, forums and sales calls, and that research becomes the prompts I track. AI visibility without audience intelligence is guessing. [The AI Intelligence Loop](/blog/ai-intelligence-loop/) is how I keep the research and the tracking feeding each other.
@@ -126,6 +134,8 @@ And the audience intelligence engines I have set up continue to provide buyer in
 - Showing you where each prompt came from
 
 ## Are they looking past your content?
+
+A good agency reviews your navigation, page structure and how your site describes what you do.
 
 Before any of your content can help, AI has to be able to find it and understand what your site is about. If your navigation labels, page structure and the way your site describes what you do don't line up, AI can't find a clean answer on your site in the first place, and the most beautifully optimized blog post in the world won't fix that. I wrote about this in [why brands with strong SEO still go invisible in AI](/blog/why-strong-seo-invisible-in-ai/), and if a redesign is coming, [put AI visibility in the RFP](/blog/website-redesign-rfp-ai-visibility/) now so you're not retrofitting later.
 
