@@ -13,7 +13,7 @@ faqs:
   - question: "What's the difference between an AEO agency and a GEO agency?"
     answer: "Mostly the name. AEO and GEO both describe getting your brand into AI answers, and most agencies use the terms interchangeably. I'd judge the process behind the label (what they track, how often and where their prompts come from) instead of which acronym is on their website."
   - question: "How often should AI visibility be tracked?"
-    answer: "Daily, if you're making decisions from it. AI answers move around a lot from one day to the next, so a single snapshot can tell you a brand never shows up on a question where it actually appears several days a week. The daily tracking feeds a regular report (weekly, bi-weekly or monthly, depending on what makes sense for the brand), and a full re-audit makes sense when something big changes."
+    answer: "Daily, if you're making decisions from it. AI answers move around a lot from one day to the next, so a single snapshot can tell you a brand never shows up on a question where it actually appears several days a week. The daily tracking feeds a regular report (weekly, bi-weekly or monthly, depending on what makes sense for the brand)."
   - question: "Can an AEO or GEO agency guarantee my brand shows up in ChatGPT?"
     answer: "No, and I'd be wary of anyone who says they can. AI writes its answer from what it learned in training first and attaches sources after, so nobody controls what it says. A good agency structures your site and your third-party presence so the odds move in your favor, then tracks what actually changes."
   - question: "What should an AI visibility report include?"
@@ -110,8 +110,6 @@ Your AI visibility report should explain what the numbers mean:
 - What your team should publish or fix next, in priority order
 
 And leadership needs their own version. I always include a custom leadership dashboard, because it gives them the full search story, how AI visibility connects to traditional search, what the latest algorithm shifts mean and confidence that the team is on top of it. Your CMO wants to walk into the meeting knowing what's happening and what the team is doing about it, and forty rows of prompts won't get them there. ([AI visibility for CMOs](/blog/ai-visibility-for-cmos/) goes deeper on this.)
-
-A full re-audit is its own thing. I re-run that when something big changes, like a site restructure or a new product category.
 
 ## Where do their prompts come from?
 
