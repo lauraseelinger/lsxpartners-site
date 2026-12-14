@@ -1,6 +1,6 @@
 ---
 title: "How to Choose an AEO or GEO Agency: 6 Questions to Ask"
-description: "How to choose an AEO or GEO agency: six questions on brand identity, daily tracking, competitors, reporting, buyer research and site structure."
+description: "Choose an AEO or GEO agency that tracks you and your competitors daily on every AI engine, builds prompts from buyer research and reviews your site structure."
 pubDate: 2026-12-14
 register: punchy-personal
 tags: ["ai-visibility", "aeo", "geo", "aeo-agency", "geo-agency"]
