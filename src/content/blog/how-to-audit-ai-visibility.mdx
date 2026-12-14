@@ -80,11 +80,21 @@ I recently saw this with a home-hardware client. They have a product built to so
 
 ### Where should your AI visibility audit prompts come from?
 
-From your buyers, not your marketing team. Before I write a single prompt, I run [audience intelligence](/blog/audience-intelligence) — pulling the questions buyers ask in their own words from wherever they ask them. That means sales calls, customer support data, reviews, Reddit threads and industry forums. Those questions become the prompts. When there isn’t much public conversation (a lot of B2B buyers don’t post on Reddit about procurement, shocker), the sales and support data does more of the work, and I also pull from what the buyer publishes, like the scoring criteria in an RFP or the session titles at their industry conference.
+From your buyers, not your marketing team. Before I write a single prompt, I run [audience intelligence](/blog/audience-intelligence) and pull the questions buyers ask in their own words from wherever they ask them.
+
+<ul class="icon-list">
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><strong>Sales calls.</strong> The questions prospects ask before they sign.</span></li>
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg></span><span><strong>Customer support data.</strong> The questions customers ask after they buy.</span></li>
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span><strong>Reviews.</strong> The words customers use to describe the problem you solved for them.</span></li>
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><strong>Industry forums and Reddit.</strong> Where buyers ask each other for recommendations. Reddit is also the most-cited domain across AI platforms.</span></li>
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span><span><strong>What the buyer publishes.</strong> The scoring criteria in an RFP or the session titles at their industry conference. This helps most with B2B buyers who don’t post much in public.</span></li>
+</ul>
+
+Those questions become the prompts.
 
 Then I split the prompts into two groups:
 
-- **Brand-free prompts** name no brand at all. “What’s the best way to keep my fab running while we expand it?” This is how buyers ask before they know you exist, so these results matter most.
+- **Brand-free prompts** name no brand at all. “What’s the best way to [solve the problem your product solves] on a tight budget?” This is how buyers ask before they know you exist, so these results matter most.
 - **Branded prompts** name you or a competitor. Head-to-heads, pricing, “is [brand] worth it.” These tell you how AI describes you once someone already has your name.
 
 If you only test branded prompts, you’ll feel great about yourself and learn almost nothing (the dashboard will look amazing, though).
@@ -117,7 +127,7 @@ Not every time. In October I ran a med tech client’s 61 tracked prompts throug
 
 - **ChatGPT** searched on 100% of runs.
 - **Gemini** searched on 80%.
-- **Claude** searched on 44%. The symptom, fear and “am I a candidate” questions it mostly answered from memory.
+- **Claude** searched on 44%. It mostly answered the early, personal questions from memory.
 
 When an engine answers from memory, your new page can’t help you on that question yet, because the engine never goes looking for it. Third-party reputation and long-term presence matter most on those questions, so I don’t promise anyone fast results on every prompt.
 

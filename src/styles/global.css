@@ -131,6 +131,10 @@ strong { font-weight: 600; }
 }
 .post__body .step-short ul { margin: 0; }
 .post__body .step-short li { font-size: 1.02rem; }
+.post__body .icon-list { list-style: none; padding: 0; margin: var(--space-3) 0; display: grid; gap: 0.6rem; }
+.post__body .icon-list li { display: flex; align-items: flex-start; gap: 0.9rem; margin: 0; padding: 0.85rem 1rem; background: var(--cream); border-radius: 12px; }
+.post__body .icon-list li::before { content: none; }
+.post__body .icon-list__icon { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: color-mix(in srgb, var(--rust) 12%, transparent); color: var(--rust); }
 
 .post__body .back-to-steps { text-align: right; font-size: var(--text-sm); margin-bottom: 0; }
 .post__body .back-to-steps a { text-decoration: none; }
