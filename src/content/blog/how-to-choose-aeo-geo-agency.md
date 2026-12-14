@@ -139,12 +139,12 @@ Schema, FAQ blocks and answer-first formatting matter too, but they're the easy 
 
 ## What are the red flags when hiring an AEO or GEO agency?
 
-- They guarantee rankings, placements or citations in ChatGPT (or anywhere else)
+- They guarantee rankings, placements or citations across AI engines
 - The whole report is one blended score
 - The deliverable is a list of prompts and percentages with no strategy behind it
 - Nobody did any audience research before writing the prompts
-- AI visibility is a line item tacked on to another service, and nobody owns the strategy
-- They can't show you a real brand where they've implemented, measured and reported on these KPIs
+- AI visibility is a line item tacked on to another service
+- They don't have client receipts or examples to share where they've implemented, measured and reported on these KPIs
 
 ## What should you ask an AEO agency before you sign?
 
