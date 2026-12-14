@@ -116,7 +116,7 @@ And leadership needs their own version. I include a custom leadership dashboard,
 
 Most of the surface-level work I see falls apart right here. If the prompt list came out of a brainstorm in a conference room, you're tracking the questions your team THINKS buyers ask. Buyers using AI describe their whole situation in their own words, sometimes across an entire conversation, and a brainstormed list rarely sounds anything like that.
 
-And the audience intelligence engines I have set up continue to provide buyer insights and conversational patterns. I pull from the places buyers actually talk (Reddit threads, reviews, forums and sales calls), and that research becomes the prompts I track. AI visibility without audience intelligence is guessing. [The AI Intelligence Loop](/blog/ai-intelligence-loop/) is how I keep the research and the tracking feeding each other.
+And the audience intelligence engines I have set up continue to provide buyer insights and conversational patterns. I pull from the places buyers actually talk, like Reddit threads, reviews, forums and sales calls, and that research becomes the prompts I track. AI visibility without audience intelligence is guessing. [The AI Intelligence Loop](/blog/ai-intelligence-loop/) is how I keep the research and the tracking feeding each other.
 
 **What they should be doing with your prompts**
 
