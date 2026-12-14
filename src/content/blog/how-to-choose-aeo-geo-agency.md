@@ -7,6 +7,7 @@ tags: ["ai-visibility", "aeo", "geo", "aeo-agency", "geo-agency"]
 heroImage: "/images/blog/how-to-choose-aeo-geo-agency.jpg"
 heroAlt: "Laura Seelinger presenting on AI visibility at Great Lakes AI Week"
 heroNarrow: true
+hideHero: true
 faqs:
   - question: "What does an AEO or GEO agency do?"
     answer: "An AEO (answer engine optimization) or GEO (generative engine optimization) agency works on getting your brand named and cited when buyers ask ChatGPT, Gemini, Claude, Perplexity or Google's AI about your category. A good one tracks what those engines say about you every day, figures out which sources they pull from, builds prompts from real buyer research and turns all of it into what your team should publish or fix next."
@@ -20,17 +21,13 @@ faqs:
     answer: "Where your brand gained and slipped on each engine, how you compare to competitors, which sources AI cited, whether mentions turned into citations and what to publish or fix next. It should also have a leadership view that connects AI visibility to traditional search, so it makes sense in the room where budget gets decided."
 ---
 
-I've met with other pros offering AI visibility, and they only understand and implement surface-level strategies. I'm talking about the PR firm that tacks on AI visibility to the deliverable because they heard third-party sources help, but they're not looking at the brand's full AI brand identity from a marketing strategist lens.
-
-And to be clear, third-party sources DO help. But if third-party placements are the whole plan, you're paying for one piece of the puzzle and hoping AI figures out the rest.
+If you're looking for an AI visibility expert or agency, make sure they can answer these six questions. I've had meetings with some firms to discuss collaborations, and it's clear that they only understand and implement surface-level strategies. I'm talking about the PR firm that tacks on AI visibility to the deliverable because they heard third-party sources help, but they're not looking at the brand's full AI brand identity from a marketing strategist lens. That doesn't do a whole lot for the end client.
 
 <div class="post-lede" style="background:#f4ece0;border-left:5px solid #b55434;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.6rem 0;">
 
 AEO (answer engine optimization) and GEO (generative engine optimization) are two names for the same goal, which is getting your brand named and cited when buyers ask ChatGPT, Gemini, Claude, Perplexity or Google's AI about your category. When you're choosing an agency for it, look for six things in their process. They look at your whole AI brand identity, track you every day across the engines, track your competitors right alongside you, turn that tracking into content priorities, build prompts from real buyer research and look past your content to how your site is built.
 
 </div>
-
-So if you're about to hire an AEO or GEO agency, a consultant or a strategist like me, these are the six things I'd want to see. It's the same list I'd want a brand to hold me to.
 
 ## Are they looking at your whole AI brand identity?
 
