@@ -1,5 +1,5 @@
 ---
-title: "How to Choose an AEO or GEO Agency: 7 Things to Look For"
+title: "How to Choose an AEO or GEO Agency: 6 Things to Look For"
 description: "How to choose an AEO or GEO agency for your brand: daily tracking across AI engines, competitor tracking and prompts built from real buyer research."
 pubDate: 2026-12-14
 register: punchy-personal
@@ -26,11 +26,11 @@ And to be clear, third-party sources DO help. But if third-party placements are 
 
 <div class="post-lede" style="background:#f4ece0;border-left:5px solid #b55434;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.6rem 0;">
 
-AEO (answer engine optimization) and GEO (generative engine optimization) are two names for the same goal, which is getting your brand named and cited when buyers ask ChatGPT, Gemini, Claude, Perplexity or Google's AI about your category. When you're choosing an agency for it, look for seven things in their process. They look at your whole AI brand identity, track you every day across the engines, track your competitors right alongside you, turn that tracking into content priorities, build prompts from real buyer research, look past your content to how your site is built and tell you upfront that nobody can guarantee you a spot in ChatGPT.
+AEO (answer engine optimization) and GEO (generative engine optimization) are two names for the same goal, which is getting your brand named and cited when buyers ask ChatGPT, Gemini, Claude, Perplexity or Google's AI about your category. When you're choosing an agency for it, look for six things in their process. They look at your whole AI brand identity, track you every day across the engines, track your competitors right alongside you, turn that tracking into content priorities, build prompts from real buyer research and look past your content to how your site is built.
 
 </div>
 
-So if you're about to hire an AEO or GEO agency, a consultant or a strategist like me, these are the seven things I'd want to see. It's the same list I'd want a brand to hold me to.
+So if you're about to hire an AEO or GEO agency, a consultant or a strategist like me, these are the six things I'd want to see. It's the same list I'd want a brand to hold me to.
 
 ## Are they looking at your whole AI brand identity?
 
@@ -118,26 +118,15 @@ Most of the surface-level work I see falls apart right here. If the prompt list 
 
 And the audience intelligence engines I have set up continue to provide buyer insights and conversational patterns. I pull from the places buyers actually talk (Reddit threads, reviews, forums and sales calls), and that research becomes the prompts I track. AI visibility without audience intelligence is guessing. [The AI Intelligence Loop](/blog/ai-intelligence-loop/) is how I keep the research and the tracking feeding each other.
 
-Then there are grounding searches, the background searches AI runs before it writes an answer. They don't show up in Semrush or any other keyword tool, and they decide which pages are even eligible to be cited. When I pulled the grounding searches for my own brand's tracked questions in December, ChatGPT and Google's AI Mode were searching phrases like these.
-
-<div style="background:#eaf1f3;border-left:5px solid #a3bbc3;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.4rem 0;font-size:0.97rem;line-height:1.6;color:#26383f;">
-<div style="font-family:var(--font-heading);font-weight:700;font-size:1.05rem;color:#2f4a53;margin-bottom:4px;">What ChatGPT and Google's AI Mode searched for my brand</div>
-<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><div>"best AI visibility consultants B2B brands"</div></div>
-<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><div>"generative engine optimization agency vs in house team"</div></div>
-</div>
-
-(So yes, AI is partly why this post exists. Practicing what I preach over here!)
-
 **What they should be doing with your prompts**
 
 - Building your prompts from audience research before they track anything
 - Updating those prompts as the buyer conversation shifts
-- Pulling the grounding searches AI runs for your prompts
-- Getting that wording into your titles, headings and FAQs
+- Showing you where each prompt came from
 
 ## Are they looking past your content?
 
-I will say this until I'm blue in the face, retrievability is upstream of content. If your navigation labels, page structure and the way your site describes what you do don't line up, AI can't find a clean answer on your site in the first place, and the most beautifully optimized blog post in the world won't fix that. I wrote about this in [why brands with strong SEO still go invisible in AI](/blog/why-strong-seo-invisible-in-ai/), and if a redesign is coming, [put AI visibility in the RFP](/blog/website-redesign-rfp-ai-visibility/) now so you're not retrofitting later.
+Before any of your content can help, AI has to be able to find it and understand what your site is about. If your navigation labels, page structure and the way your site describes what you do don't line up, AI can't find a clean answer on your site in the first place, and the most beautifully optimized blog post in the world won't fix that. I wrote about this in [why brands with strong SEO still go invisible in AI](/blog/why-strong-seo-invisible-in-ai/), and if a redesign is coming, [put AI visibility in the RFP](/blog/website-redesign-rfp-ai-visibility/) now so you're not retrofitting later.
 
 **What they should be reviewing**
 
@@ -147,26 +136,6 @@ I will say this until I'm blue in the face, retrievability is upstream of conten
 - Which pages to fix first on YOUR site, and why
 
 Schema, FAQ blocks and answer-first formatting matter too, but they're the easy part and anyone can google that checklist.
-
-## Will they tell you what they can't guarantee?
-
-If someone guarantees you a spot in ChatGPT, run. AI writes its answer from what it learned first and attaches sources after, so nobody controls what it says (me included). What a good agency CAN do is structure your site and your presence on third-party sources so the odds move in your favor, then track what actually changes and tell you when something didn't work.
-
-I wouldn't be afraid to ask what tools they use either. Each tool measures something different, and some settings can inflate numbers or give false positives.
-
-<div style="background:#eaf1f3;border-left:5px solid #a3bbc3;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.4rem 0;font-size:0.97rem;line-height:1.6;color:#26383f;">
-<div style="font-family:var(--font-heading);font-weight:700;font-size:1.05rem;color:#2f4a53;margin-bottom:4px;">Two tools, two questions</div>
-<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><strong>Semrush.</strong> How a brand stacks up against its competitors.</div></div>
-<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M6 16c.8-1.5 1.8-2.2 3-2.2s2.2.7 3 2.2M15 10h3M15 13h3"/></svg></div><div><strong>Spyglasses.</strong> Whether AI is describing the brand accurately.</div></div>
-</div>
-
-Those are two different questions with two different fixes, and one tool's score on its own can send your team chasing the wrong thing ([more on what a single score misses](/blog/what-your-ai-visibility-score-cant-tell-you/)).
-
-**What they should be doing instead**
-
-- Telling you upfront what they can't promise
-- Using more than one tool and explaining what each one measures
-- Showing you what changed after each round of work, including what didn't work
 
 ## What are the red flags when hiring an AEO or GEO agency?
 
@@ -201,4 +170,3 @@ I'm Laura Seelinger, AI visibility strategist and founder of LSX Partners. If yo
 
 - LSX Partners client data, two B2B brands: daily AI answer tracking across ChatGPT, Gemini and Google AI Overviews, December 2026.
 - LSX Partners client data, one B2B brand: competitor share of AI answers by engine, 30 days ending December 14, 2026, compared with the 30 days before.
-- LSX Partners own-brand tracking: grounding searches run by ChatGPT and Google AI Mode for LSX's tracked prompts, pulled December 14, 2026.
