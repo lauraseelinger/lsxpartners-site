@@ -42,9 +42,22 @@ So before anyone starts pitching placements, they should be able to tell you wha
 
 To do that, you need proper tracking. My retainer clients are set up for daily prompt tracking, so we can see exactly how they show up on each engine and how they compare to their competitors.
 
-Daily matters because AI answers move around a LOT more than people expect. For example, if I were only looking at one day of data, I would state that a B2B client I was auditing never gets mentioned on one of their key buyer questions. But when I look at the patterns over time, I see ChatGPT and Gemini each naming the brand on 43% of the days. For two B2B brands I track, whether the brand got named changed from day to day on 50% of the question-and-engine pairs for one and 61% for the other.
+Daily matters because AI answers move around a LOT more than people expect.
 
-So if an agency runs each prompt once, or checks in once a quarter, and then tells you you're "never" showing up somewhere, ask how many days of data that's based on.
+<div style="background:#eaf1f3;border-left:5px solid #a3bbc3;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.4rem 0;font-size:0.97rem;line-height:1.6;color:#26383f;">
+<div style="font-family:var(--font-heading);font-weight:700;font-size:1.05rem;color:#2f4a53;margin-bottom:4px;">What one day of data can hide</div>
+<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="12" cy="15" r="1.6"/></svg></div><div><strong>One day of data.</strong> If I were only looking at one day, I would state that a B2B client I was auditing never gets mentioned on one of their key buyer questions.</div></div>
+<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg></div><div><strong>The pattern over time.</strong> When I look at every day of tracking, I see ChatGPT and Gemini each naming the brand on 43% of the days.</div></div>
+<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></div><div><strong>Across two B2B brands I track.</strong> Whether the brand got named changed from day to day on 50% of the question-and-engine pairs for one and 61% for the other.</div></div>
+</div>
+
+So whoever you hire should be doing all of this with your tracking and reporting:
+
+- Tracking your prompts every day, on every engine your buyers actually use
+- Reporting on the patterns over time, with the number of days behind every stat
+- Backing up any "never" or "always" with the full date range it covers
+- Flagging shifts as they happen, like a competitor suddenly showing up or an engine dropping your citations
+- Telling you what each pattern means for what your team publishes or fixes next
 
 ## Are they tracking your competitors too?
 
