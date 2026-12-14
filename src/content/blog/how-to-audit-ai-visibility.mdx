@@ -61,7 +61,6 @@ An AI visibility audit is a structured check of how AI engines like ChatGPT, Gem
 ## STEP 1: FIND OUT WHAT AI ACTUALLY THINKS ABOUT YOUR BRAND
 
 <div class="step-short">
-<p class="step-short__label">The short version</p>
 
 - Build your prompts from what buyers actually say in sales calls, support data, reviews and forums, and split them into brand-free and branded.
 - Run the prompts through a dedicated AI visibility tool.
@@ -85,7 +84,7 @@ From your buyers, not your marketing team. Before I write a single prompt, I run
 <li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><strong>Sales calls.</strong> The questions prospects ask before they sign.</span></li>
 <li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg></span><span><strong>Customer support data.</strong> The questions customers ask after they buy.</span></li>
 <li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span><strong>Reviews.</strong> The words customers use to describe the problem you solved for them.</span></li>
-<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><strong>Industry forums and Reddit.</strong> Where buyers ask each other for recommendations. Reddit is also the most-cited domain across AI platforms.</span></li>
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><strong>Community forums.</strong> Where buyers ask each other for recommendations. Reddit is also the most-cited domain across AI platforms.</span></li>
 <li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span><span><strong>What the buyer publishes.</strong> The scoring criteria in an RFP or the session titles at their industry conference. This helps most with B2B buyers who don’t post much in public.</span></li>
 </ul>
 
@@ -127,24 +126,23 @@ Well, it’s not that Semrush is wrong, it’s just measuring something differen
 ## STEP 2: AUDIT YOUR SITE FOR AI EXTRACTABILITY (NOT JUST SEO)
 
 <div class="step-short">
-<p class="step-short__label">The short version</p>
 
 - Confirm AI crawlers can reach your pages before you touch any copy.
 - Rework existing pages into self-contained answer blocks with descriptive headings, FAQs and schema.
-- Set up Spyglasses tracking now, because it only collects data from the day you start.
+- Set up prompt tracking before you make any strategic decisions.
 
 </div>
 
-After you learn your brand is not represented in AI accurately, the most important thing to do is to NOT create NEW content. The first thing you have to do is more boring — you need to audit the current content. Because new content on top of a broken foundation is a little bit like polishing a turd, or putting lipstick on a pig (no offense — your content is probably great in the traditional sense, but like I said, we have to rewrite the script).
+After you learn your brand is not represented in AI accurately, the most important thing to do is to NOT create NEW content. The first thing you have to do is more boring — you need to audit the current content. Because new content on top of a broken foundation is a little bit like polishing a turd.
 
 ### Can AI crawlers actually reach your site?
 
-Check this first, because none of the structure work below matters if AI can’t get to the page.
+If the structure isn't designed for AI extractability, the other updates won't matter.
 
-- **robots.txt.** Read the whole file, not just the top line. The damage is usually in narrow paths (product availability, variant selectors, search and filter pages) and in which AI crawlers are named and blocked.
-- **Your CDN’s bot settings.** Cloudflare lets every site owner block AI bots by category, and since September 15, 2026, [new domains block some of them by default](/blog/cloudflare-blocking-ai-crawlers). Plenty of teams don’t know theirs is switched on.
-- **JavaScript rendering.** If your content only appears after JavaScript runs, many AI crawlers see a blank page. View the page with JavaScript off and see what’s left.
-- **Your navigation and page structure.** If the way your site labels and organizes things doesn’t match how buyers phrase the question, AI has a hard time finding the page that answers it, no matter how good the page is.
+- **robots.txt.** Make sure it isn’t blocking AI crawlers.
+- **Bot settings.** Check whether your host or CDN blocks AI bots, since [Cloudflare now blocks some of them by default](/blog/cloudflare-blocking-ai-crawlers) on new domains.
+- **JavaScript.** Content that only loads with JavaScript can look blank to AI crawlers.
+- **Navigation.** Label pages the way your buyers phrase their questions.
 
 And verify it the boring way, with a raw request (curl) under a normal browser, Googlebot and no user agent at all. I’m telling on myself here. In September I published a Columbia Sportswear teardown that said their site was blocking requests and their sitemap was broken. Both were wrong. The automated tool I used had been served a bot-check page that returned a normal “success” code, and I read that page as the site’s answer. Jim Wrubel at Spyglasses caught it, I fixed it and now curl gets the final word on every technical claim I make.
 
@@ -237,7 +235,6 @@ Nothing about this is a set-it-and-forget-it process. AI platforms are constantl
 ## STEP 3: MAP WHERE YOU EXIST OUTSIDE YOUR OWN SITE
 
 <div class="step-short">
-<p class="step-short__label">The short version</p>
 
 - AI builds your brand identity from everything written about you, including reviews, community forums, YouTube, press and directories.
 - Check each source and note where you’re missing or described in words you’d never use.
@@ -329,7 +326,6 @@ That is where AI brand identities come from, and the truth is, you probably have
 ## STEP 4: PRIORITIZE BY PLATFORM BASED ON YOUR AUDIENCE
 
 <div class="step-short">
-<p class="step-short__label">The short version</p>
 
 - Every engine searches a different index and cites different sources, so visibility on one rarely transfers to another.
 - Start with the platforms you’re already closest to winning, then expand.
@@ -405,7 +401,6 @@ That said, you can make some practical decisions based on your current content a
 ## STEP 5: BUILD OR OPTIMIZE CONTENT FOR THE GAPS
 
 <div class="step-short">
-<p class="step-short__label">The short version</p>
 
 - Fix your existing pages before you publish anything new.
 - Then pick the two or three outside sources where your audience is most active and you’re most absent.
@@ -477,7 +472,6 @@ Use the audience intelligence work from Step 1 to inform every decision you make
 ## STEP 6: SET UP MONITORING SO YOU’RE NOT FLYING BLIND
 
 <div class="step-short">
-<p class="step-short__label">The short version</p>
 
 - Your first audit is the baseline, and ongoing tracking shows you the patterns.
 - Report recurring sources and distinct counts, and re-run the full audit after big changes or once a quarter.
