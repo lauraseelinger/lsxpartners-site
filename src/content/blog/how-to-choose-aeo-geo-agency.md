@@ -22,7 +22,7 @@ faqs:
 
 I've met with other pros offering AI visibility, and they only understand and implement surface-level strategies. I'm talking about the PR firm that tacks on AI visibility to the deliverable because they heard third-party sources help, but they're not looking at the brand's full AI brand identity from a marketing strategist lens.
 
-And to be clear, third-party sources DO help. Surgeons answering patient questions on Reddit in their own names has been one of my favorite wins with my med tech client this year. But if third-party placements are the whole plan, you're paying for one piece of the puzzle and hoping AI figures out the rest.
+And to be clear, third-party sources DO help. But if third-party placements are the whole plan, you're paying for one piece of the puzzle and hoping AI figures out the rest.
 
 <div class="post-lede" style="background:#f4ece0;border-left:5px solid #b55434;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.6rem 0;">
 
@@ -34,17 +34,17 @@ So if you're about to hire an AEO or GEO agency, a consultant or a strategist li
 
 ## Are they looking at your whole AI brand identity?
 
-AI doesn't take your brand's word for it. It forms an identity for your brand based on what the ENTIRE internet has decided you are, which makes your website one voice in a really loud room. Reviews, Reddit threads, comparison articles, even the outdated bio on a dormant social profile all get a say. (I found my own forgotten Linktree feeding AI an old description of my business, and I do this for a living. WOMP WOMP.)
+AI doesn't take your brand's word for it. It forms an identity for your brand based on what the ENTIRE internet has decided you are, which makes your website one voice in a really loud room. Reviews, Reddit threads, comparison articles, even the outdated bio on a dormant social profile all get a say.
 
-So before anyone starts pitching placements, they should be able to tell you what AI says about you right now, whether it's accurate, who it recommends instead of you and where it's getting all of that from. That brand identity picture is what decides which third-party sites are worth your time and what you need to say once you're there. I walk through how I find all of it in my [step-by-step AI visibility audit](/blog/how-to-audit-ai-visibility/).
+So before anyone starts pitching placements, they should be able to tell you what AI says about you right now, whether it's accurate, who it recommends instead of you and where it is getting all of the information from. That brand identity picture is what decides which third-party sites are worth your time and what you need to say once you're there. I walk through how I find all of it in my [step-by-step AI visibility audit](/blog/how-to-audit-ai-visibility/).
 
 ## How often should an AEO agency track your brand?
 
-To do that, you need proper tracking. My retainer clients are set up for daily prompt tracking, so we see just where they're at across engines, and where competitors are.
+To do that, you need proper tracking. My retainer clients are set up for daily prompt tracking, so we can see exactly how they show up on each engine and how they compare to their competitors.
 
-Daily matters because AI answers move around a LOT more than people expect, and I learned that the humbling way this month. I had a line in a client audit saying the engines never mention one of the brands on a question about cutting processing fees, and it was based on one answer per engine. Then I pulled every day of tracking, and ChatGPT and Gemini had each named the brand on 43% of the days. Oof. Across the two software brands I was auditing, whether the brand got named changed from day to day on 50% of the question-and-engine pairs for one and 61% for the other.
+Daily matters because AI answers move around a LOT more than people expect. For example, if I were only looking at one day of data, I would state that a client I was auditing never gets mentioned when buyers ask about cutting processing fees. But when I look at the patterns over time, I see ChatGPT and Gemini each naming the brand on 43% of the days. Across two software brands I track, whether the brand got named changed from day to day on 50% of the question-and-engine pairs for one and 61% for the other.
 
-So if an agency runs each prompt once, or checks in once a quarter, and then tells you you're "never" showing up somewhere, ask how many days of data that's based on. (I ask myself that question now too.)
+So if an agency runs each prompt once, or checks in once a quarter, and then tells you you're "never" showing up somewhere, ask how many days of data that's based on.
 
 ## Are they tracking your competitors too?
 
