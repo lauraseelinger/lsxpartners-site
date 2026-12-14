@@ -19,8 +19,8 @@ faqs:
     answer: "Mostly the name. AEO and GEO both describe getting your brand into AI answers, and most agencies use the terms interchangeably. I'd judge the process behind the label (what they track, how often and where their prompts come from) instead of which acronym is on their website."
   - question: "How often should AI visibility be tracked?"
     answer: "Daily, if you're making decisions from it. AI answers move around a lot from one day to the next, so a single snapshot can tell you a brand never shows up on a question where it actually appears several days a week. The daily tracking feeds a regular report (weekly, bi-weekly or monthly, depending on what makes sense for the brand)."
-  - question: "Can an AEO or GEO agency guarantee my brand shows up in ChatGPT?"
-    answer: "No, and I'd be wary of anyone who says they can. AI writes its answer from what it learned in training first and attaches sources after, so nobody controls what it says. A good agency structures your site and your third-party presence so the odds move in your favor, then tracks what actually changes."
+  - question: "Can an AEO or GEO agency guarantee my brand shows up across AI engines?"
+    answer: "No. AI answers come from what the engine learned in training and the sources it finds when it searches, and no agency controls either one. What a good agency can do is strengthen your brand identity, content and site structure so you're more likely to show up, then track what actually changes over time."
   - question: "What should an AI visibility report include?"
     answer: "Where your brand gained and slipped on each engine, how you compare to competitors, which sources AI cited, whether mentions turned into citations and what to publish or fix next. It should also have a leadership view that connects AI visibility to traditional search, so it makes sense in the room where budget gets decided."
 ---
@@ -52,7 +52,7 @@ That brand identity picture is what decides which third-party sites are worth yo
 
 ## How often should an AEO agency track your brand?
 
-An AEO agency should track your brand every day, on every engine your buyers use. My retainer clients are set up for daily prompt tracking, so we can see exactly how they show up on each engine and how they compare to their competitors.
+An AEO agency should track your brand every day, on every engine your buyers use. My retainer clients are set up for prompt tracking, so we can see exactly how they show up on each engine and how they compare to their competitors.
 
 Daily matters because AI answers move around a LOT more than people expect.
 
