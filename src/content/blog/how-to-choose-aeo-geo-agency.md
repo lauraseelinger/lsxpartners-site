@@ -13,7 +13,7 @@ faqs:
   - question: "What's the difference between an AEO agency and a GEO agency?"
     answer: "Mostly the name. AEO and GEO both describe getting your brand into AI answers, and most agencies use the terms interchangeably. I'd judge the process behind the label (what they track, how often and where their prompts come from) instead of which acronym is on their website."
   - question: "How often should AI visibility be tracked?"
-    answer: "Daily, if you're making decisions from it. AI answers move around a lot from one day to the next, so a single snapshot can tell you a brand never shows up on a question where it actually appears several days a week. The daily tracking feeds a regular report (monthly for most of my clients, weekly if you want it), and a full re-audit makes sense when something big changes."
+    answer: "Daily, if you're making decisions from it. AI answers move around a lot from one day to the next, so a single snapshot can tell you a brand never shows up on a question where it actually appears several days a week. The daily tracking feeds a regular report (weekly, bi-weekly or monthly, depending on what makes sense for the brand), and a full re-audit makes sense when something big changes."
   - question: "Can an AEO or GEO agency guarantee my brand shows up in ChatGPT?"
     answer: "No, and I'd be wary of anyone who says they can. AI writes its answer from what it learned in training first and attaches sources after, so nobody controls what it says. A good agency structures your site and your third-party presence so the odds move in your favor, then tracks what actually changes."
   - question: "What should an AI visibility report include?"
@@ -76,11 +76,11 @@ And the engines don't agree with each other. A brand can show up well in Gemini 
 
 <div style="background:#eaf1f3;border-left:5px solid #a3bbc3;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.4rem 0;font-size:0.97rem;line-height:1.6;color:#26383f;">
 <div style="font-family:var(--font-heading);font-weight:700;font-size:1.05rem;color:#2f4a53;margin-bottom:4px;">What a blended score can hide</div>
-<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 1 1 16 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.2"/></svg></div><div><strong>The headline score.</strong> A client's SEO tool said they were "leading across platforms."</div></div>
-<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><div><strong>Engine by engine.</strong> A competitor was clearly ahead on Perplexity, and the "leading" label read the same on every tab, including the one we were losing on.</div></div>
+<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 1 1 16 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.2"/></svg></div><div><strong>The headline score.</strong> A client's SEO tool showed an AI visibility score of 85%, "leading across platforms."</div></div>
+<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><div><strong>The buyer questions.</strong> When I ran the actual questions buyers ask about the problem that brand solves, they had 0% share of voice on 94% of them.</div></div>
 </div>
 
-You only catch that by looking at each engine on its own ([full story in my AEO vs SEO post](/blog/ai-visibility-consultant-vs-seo-agency/)).
+You only catch that by looking past the headline number at each question and each engine ([full story in my AEO vs SEO post](/blog/ai-visibility-consultant-vs-seo-agency/)).
 
 **What they should be doing with competitor tracking**
 
@@ -91,15 +91,15 @@ You only catch that by looking at each engine on its own ([full story in my AEO 
 
 ## What should an AI visibility report actually change?
 
-The daily tracking creates a solid monthly report that informs the next month's content priorities. (Monthly is what most of my retainers run on, but I'd happily do it weekly if a client wanted to pay for it!) Whatever the cadence, the report should change what your team does next. If it's just a page of numbers going up and down, somebody on your team still has to figure out what to do about it, and that's the part you're paying for.
+The daily tracking creates a solid report that informs the next round of content priorities. Whether that's weekly, bi-weekly or monthly, the report should change what your team does next. If it's just a page of numbers going up and down, somebody on your team still has to figure out what to do about it, meaning you still have to fill the "strategist" role even though you're paying one!
 
-A good report reads the numbers for you, too.
+Your AI visibility report should explain what the numbers mean:
 
 <div style="background:#eaf1f3;border-left:5px solid #a3bbc3;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.4rem 0;font-size:0.97rem;line-height:1.6;color:#26383f;">
 <div style="font-family:var(--font-heading);font-weight:700;font-size:1.05rem;color:#2f4a53;margin-bottom:4px;">When a drop is good news</div>
 <div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg></div><div><strong>Mentions dropped.</strong> One month a client's AI mentions went down, and on its own that line makes it look like something broke.</div></div>
-<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg></div><div><strong>Citations went up.</strong> At the same time, AI started citing them as the actual source instead of just name-dropping them.</div></div>
-<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg></div><div><strong>The read.</strong> A number going down that was actually great news (<a href="/blog/ai-citations-vs-brand-mentions/">I break down mentions vs. citations here</a>).</div></div>
+<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg></div><div><strong>Citations went up.</strong> At the same time, AI started citing them as the actual source instead of just name-dropping them (<a href="/blog/ai-citations-vs-brand-mentions/">more on mentions vs. citations</a>).</div></div>
+<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg></div><div><strong>The read.</strong> If you only look at the numbers, you miss the fact that brand accuracy in answers increased.</div></div>
 </div>
 
 **What every report should include**
