@@ -14,8 +14,6 @@ faqs:
     answer: "It depends on the client and their buyers, but audits may be run across up to seven: ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google AI Overviews and Bing's AI answer. Each one re-ranks a different search index (Claude uses Brave, ChatGPT and Copilot use Bing, Gemini and AI Overviews use Google), so they cite different sources and visibility on one rarely transfers to the others."
   - question: "What does AI extractability actually mean?"
     answer: "When AI reads your site, it looks for self-contained answer blocks it can pull and cite. A 50-100 word passage that completely answers one specific question is exactly what it's looking for. Before structure matters, AI has to be able to reach the page at all, so check robots.txt, your CDN's bot settings and whether your content renders without JavaScript."
-  - question: "Do Semrush and Spyglasses measure the same thing?"
-    answer: "No. Semrush measures AI share of voice based on traditional search data, which tells you about competitive perception and demand. Spyglasses runs your tracked prompts through the AI engines and records who gets cited and how accurately AI describes your brand. They answer different questions, so I use both."
   - question: "How should you monitor AI visibility after the audit?"
     answer: "Treat the first audit as your baseline, then keep tracking the same prompts so you see patterns instead of one day's snapshot. AI citations change day to day, so report recurring sources and distinct counts (prompts where you're cited, days cited) instead of raw citation totals, and re-run the full audit after major site changes or once a quarter."
 ---
@@ -37,7 +35,7 @@ An AI visibility audit is a structured check of how AI engines like ChatGPT, Gem
 
 - **Up to seven engines.** Depending on the client and their buyers, audits may be run across seven engines: ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google AI Overviews and Bing.
 - **A point-in-time report is a snapshot.** I now set up ongoing tracking on the prompts that matter most, because AI citations shift from one day to the next and one report can mislead you in either direction.
-- **Retrievability comes before content.** Before I look at a single paragraph, I check whether AI crawlers can reach the site, and I verify it the hard way (more on why in Step 2).
+- **Retrievability comes before content.** Before I look at a single paragraph, I check whether AI crawlers can reach the site.
 - **YouTube Shorts are not the easy way in I said they were.** The data from client work pointed to long-form, and I updated Step 5 to match.
 
 </details>
@@ -115,7 +113,7 @@ That last question is the one that marketing leaders should pay the most attenti
 
 ### Why doesn’t your SEO data match what AI says about you?
 
-When I ran an audit with [Spyglasses, a dedicated AI visibility tool,](https://www.spyglasses.io/en) for a client alongside their Semrush data, Semrush showed them leading their category at 85% share of voice. Spyglasses showed 0% share of voice on the single most important query for their business. How are the two so different?
+When I ran an audit with a dedicated AI visibility tool for a client alongside their Semrush data, Semrush showed them leading their category at 85% share of voice. The AI visibility tool showed 0% share of voice on the single most important query for their business. How are the two so different?
 
 Well, it’s not that Semrush is wrong, it’s just measuring something different than whether AI understands your brand for the specific problem you exist to solve.
 
@@ -144,17 +142,13 @@ If the structure isn't designed for AI extractability, the other updates won't m
 - **JavaScript.** Content that only loads with JavaScript can look blank to AI crawlers.
 - **Navigation.** Label pages the way your buyers phrase their questions.
 
-And verify it the boring way, with a raw request (curl) under a normal browser, Googlebot and no user agent at all. I’m telling on myself here. In September I published a Columbia Sportswear teardown that said their site was blocking requests and their sitemap was broken. Both were wrong. The automated tool I used had been served a bot-check page that returned a normal “success” code, and I read that page as the site’s answer. Jim Wrubel at Spyglasses caught it, I fixed it and now curl gets the final word on every technical claim I make.
-
 ### Do your page titles and meta descriptions matter for AI?
 
-More than they did a year ago. According to Spyglasses’ research, ChatGPT’s citation pipeline checks the page title, meta description and date to decide whether a page is even worth considering, before it reads the body. So the metadata your SEO team stopped caring about is back to being a gate. Each page’s title and description should state plainly what the page answers, in the words a buyer would use.
+More than they did a year ago. According to Spyglasses’ research, ChatGPT’s citation pipeline checks the page title, meta description and date to decide whether a page is even worth considering, before it reads the body. Each page’s title and description should state plainly what the page answers, in the words a buyer would use.
 
 ### What AI extractability actually means
 
-When AI reads your site, it looks for self-contained answer blocks it can pull and cite. Unfortunately, the human-centered narrative that takes three paragraphs to make a single point is hard for AI to use, as depressing as that sounds for copywriters. A 50-100 word passage that completely answers one specific question is exactly what it’s looking for.
-
-I didn’t say you or your team would like every step of this process, it’s probably going to piss some people off, actually.
+When AI reads your site, it looks for self-contained answer blocks it can pull and cite. Unfortunately, the human-centered narrative that takes three paragraphs to make a single point is hard for AI to use. A 50-100 word passage that completely answers one specific question is exactly what it’s looking for.
 
 You have to think about the fact that, when someone asks ChatGPT a question, it isn’t going to summarize your entire 2,000-word blog post. It’s going to find the specific paragraph that answers the specific question and pull that. If your content isn’t written in extractable units, AI has nothing clean to grab.
 
@@ -179,16 +173,14 @@ You’re going to start adding more FAQs than feels comfortable. Every question 
 <details class="deep-dive">
 <summary><h4>Clear H2 and H3 headings that describe what each section actually answers</h4></summary>
 
-Another part that is going to make copywriters scream internally (or out loud, I don’t judge). The headers need to be descriptive, not clever or branded. “How AI answer engines decide what to cite” is a better heading than “The intelligence behind our approach” if you want AI to find and use that section.
+The headers need to be descriptive, not clever or branded. “How AI answer engines decide what to cite” is a better heading than “The intelligence behind our approach” if you want AI to find and use that section.
 
 </details>
 
 <details class="deep-dive">
 <summary><h4>Schema markup</h4></summary>
 
-All the schema — FAQPage, Article, Organization and HowTo schema, depending on your content type. This is the structured data layer that helps AI systems understand and trust your content. How you implement it depends on your CMS — this is one you want to tag-team with your developer or SEO specialist and make sure you’re maximizing it for AI optimizations, which might mean more schemas than you’d typically add per page.
-
-One thing to be clear about: schema will not impact your traditional SEO or Google ranking; however, it will make your content machine-readable so AI can extract and cite it. That type of optimization means a lot in 2026, especially since Google stopped showing FAQ rich results on May 7, 2026, so the value of schema migrated from earning a visual search feature to being eligible for AI citation at all.
+All the schema — FAQPage, Article, Organization and HowTo schema, depending on your content type. This is the structured data layer that helps AI systems understand and trust your content.
 
 </details>
 
@@ -205,26 +197,15 @@ If you already have the Semrush toolkit, with the info we’ve reviewed in this 
 
 However, be mindful that it measures AI share of voice based on traditional search so it won’t show you how AI actually understands your brand for the specific problem(s) you exist to solve.
 
-### Spyglasses
+### Dedicated AI visibility tools
 
-A dedicated AI visibility audit tool, Spyglasses provides a point-in-time audit with the complete view of how AI understands your brand, which sources it cites instead of you and how you compare to competitors. This info is gold because it becomes your list of what needs fixing.
+A dedicated AI visibility audit tool gives you a point-in-time audit with the complete view of how AI understands your brand, which sources it cites instead of you and how you compare to competitors. This info is gold because it becomes your list of what needs fixing.
 
-It’s what showed 0% share of voice on their most important query while Semrush was showing 85%. I’m no mathematician, but I know that’s not anything close to the same equation.
-
-If you want my top recommendation for you — but I know only less than 10% will do this part today? Run a Spyglasses audit before you do anything else in this guide. It’s worth the additional fee to your stack because the findings directly inform every step that follows — what to fix on your site, where you need to build presence, which platforms matter most for your specific brand. The audit is the literal map.
-
-### What should you set up in Spyglasses beyond the report?
-
-I didn’t give the setup behind the report enough credit in June, and it’s what makes the numbers worth trusting over time.
-
-- **The brand snapshot.** Spyglasses builds a profile of your brand from a crawl of your site, and the prompts and gap recommendations it suggests are generated from that profile. If it was built off your old positioning, every recommendation points at a business you’re not anymore. (Mine did exactly that after I repositioned LSX this summer. Every high-priority gap was for a service I’d stopped selling.)
-- **Your real prompts, loaded and tagged.** Bring in the audience intelligence prompts from Step 1 and tag each one by audience and topic so you can slice the results later. More prompts means a tighter margin of error on your share of voice.
-- **Key messages.** At the awareness stage nobody asks for a brand by name, so share of voice doesn’t exist yet. Key messages track how often the ideas you want to own show up in answers before a brand is named.
-- **Tracking projects.** These run the prompts you add to them every night, and they only collect from the day you set them up. Nothing backfills, so every week you wait is trend data you don’t get.
+Most of these tools only collect data from the day you set up tracking, so set it up before you make any strategic decisions.
 
 ### How to think about monitoring going forward
 
-The Spyglasses visibility report you run today becomes your AI visibility baseline. Then set up a cadence of running a new audit — when you’ve made significant changes like new content is published, the site is restructured or you’ve expanded your presence to new platforms.
+The AI visibility report you run today becomes your baseline. Then set up a cadence of running a new audit — when you’ve made significant changes like new content is published, the site is restructured or you’ve expanded your presence to new platforms.
 
 Continue to use Semrush for your traditional SEO, and if you have the AI toolkit, continue to monitor the report and any new capabilities.
 
@@ -484,7 +465,7 @@ You already have the tools from Step 2. This step is about turning them from a o
 
 ### Build your baseline
 
-The Spyglasses audit from Step 2 is now your AI visibility baseline. Document the share of voice numbers, the sources AI cites instead of you and the competitor comparison. Save the report somewhere your whole team can access, because you'll be comparing against it every time you run the audit again.
+The AI visibility audit from Step 2 is now your baseline. Document the share of voice numbers, the sources AI cites instead of you and the competitor comparison. Save the report somewhere your whole team can access, because you'll be comparing against it every time you run the audit again.
 
 If you're using the Semrush AI Toolkit alongside it, baseline that too. Your AI share of voice and the side-by-side comparison with your traditional SEO rankings are going to move at different speeds over time, and watching both gives you a more complete picture of what's actually working.
 
@@ -579,6 +560,5 @@ My biggest piece of advice is to figure it out now, while most of your peers are
 - [CompleteSEO, "Nearly nine in ten URLs Claude retrieves are in Brave's top 10"](https://completeseo.com/claude-web-search-runs-on-brave/) (September 1, 2026) — 1,481 queries; 87.8% Brave top 10 vs 45.6% Google top 10.
 - [Search Engine Land, Claude visibility and Brave Search rankings](https://searchengineland.com/claude-visibility-brave-search-rankings-480053) (2026) — 8% overlap between Claude and ChatGPT citations.
 - [Spyglasses Research, "Sources change far more than the shortlist"](https://research.spyglasses.io/articles/ai-sources-vs-shortlist) (November 3, 2026) — shortlist repeat rate 64–81%, third-party source repeat rate 19–46%.
-- [Search Engine Roundtable, "Google Search Drops FAQ Rich Results"](https://www.seroundtable.com/google-drops-faq-rich-results-41298.html) (May 2026) — FAQ rich results no longer shown as of May 7, 2026.
 - [Brave Search, "Brave Search Crawler"](https://search.brave.com/help/brave-search-crawler) — how Brave's crawler identifies itself and which permissions it follows.
 - [Cloudflare, "Content Independence Day"](https://blog.cloudflare.com/content-independence-day-ai-options/) — AI bot categories and the September 15, 2026 default for new domains.
