@@ -1,6 +1,6 @@
 ---
 title: "How to Run an AI Visibility Audit in 2027: A Step-by-Step Guide"
-description: "How to run an AI visibility audit in 2027: build prompts from real buyer questions, test up to seven AI engines, check what crawlers can reach, then track it nightly."
+description: "How to run an AI visibility audit in 2027: build prompts from real buyer questions, test up to seven AI engines, check what crawlers can reach, then track it over time."
 pubDate: 2026-06-08
 updatedDate: 2026-12-12
 register: punchy-personal
@@ -17,7 +17,7 @@ faqs:
   - question: "Do Semrush and Spyglasses measure the same thing?"
     answer: "No. Semrush measures AI share of voice based on traditional search data, which tells you about competitive perception and demand. Spyglasses runs your tracked prompts through the AI engines and records who gets cited and how accurately AI describes your brand. They answer different questions, so I use both."
   - question: "How should you monitor AI visibility after the audit?"
-    answer: "Treat the first audit as your baseline, then track the same prompts nightly so you see patterns instead of one day's snapshot. AI citations change day to day, so report recurring sources and distinct counts (prompts where you're cited, days cited) instead of raw citation totals, and re-run the full audit after major site changes or once a quarter."
+    answer: "Treat the first audit as your baseline, then keep tracking the same prompts so you see patterns instead of one day's snapshot. AI citations change day to day, so report recurring sources and distinct counts (prompts where you're cited, days cited) instead of raw citation totals, and re-run the full audit after major site changes or once a quarter."
 ---
 
 import StepNav from '../../components/StepNav.astro';
@@ -36,8 +36,8 @@ An AI visibility audit is a structured check of how AI engines like ChatGPT, Gem
 <summary><h3>What changed in my AI visibility audit since June 2026?</h3></summary>
 
 - **Three engines wasn’t enough.** Depending on the client and their buyers, audits may be run across seven engines: ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google AI Overviews and Bing.
-- **The prompts come from audience intelligence first.** If I write the prompts myself, I’m testing how I think buyers talk. If I pull them from what buyers actually post, I’m testing how they ACTUALLY talk.
-- **A point-in-time report is a snapshot.** I set up nightly tracking now, because AI citations shift from one day to the next and one report can mislead you in either direction.
+- **The prompts come from audience intelligence first.** If I write the prompts myself, I’m testing how I think buyers talk. If I pull them from what buyers actually say in sales calls, customer support data, reviews and forums, I’m testing how they ACTUALLY talk.
+- **A point-in-time report is a snapshot.** I now set up ongoing tracking on the prompts that matter most, because AI citations shift from one day to the next and one report can mislead you in either direction.
 - **Some engines don’t search at all for a lot of questions.** They answer from what they already learned, which changes what you can fix quickly and what takes longer.
 - **Retrievability comes before content.** Before I look at a single paragraph, I check whether AI crawlers can reach the site, and I verify it the hard way (more on why in Step 2).
 - **YouTube Shorts are not the easy way in I said they were.** The data from client work pointed to long-form, and I updated Step 5 to match.
@@ -54,7 +54,7 @@ An AI visibility audit is a structured check of how AI engines like ChatGPT, Gem
     { n: 3, title: "Map where you exist outside your own site", blurb: "The full source pool AI pulls from to build your brand identity, and how to find your gaps.", href: "#step-3-map-where-you-exist-outside-your-own-site" },
     { n: 4, title: "Prioritize by platform based on your audience", blurb: "How each AI platform decides what to cite (including Claude and Copilot), and how to make practical prioritization calls.", href: "#step-4-prioritize-by-platform-based-on-your-audience" },
     { n: 5, title: "Build or optimize content for the gaps", blurb: "Where to expand \u2014 Reddit, YouTube and third-party directories as AI visibility channels.", href: "#step-5-build-or-optimize-content-for-the-gaps" },
-    { n: 6, title: "Set up monitoring so you're not flying blind", blurb: "The tools I'm using heading into 2027, nightly tracking and a cadence that flags when things change.", href: "#step-6-set-up-monitoring-so-youre-not-flying-blind" }
+    { n: 6, title: "Set up monitoring so you're not flying blind", blurb: "The tools I'm using heading into 2027, ongoing tracking and a cadence that flags when things change.", href: "#step-6-set-up-monitoring-so-youre-not-flying-blind" }
 ]} />
 
 </div>
@@ -65,7 +65,7 @@ An AI visibility audit is a structured check of how AI engines like ChatGPT, Gem
 <div class="step-short">
 <p class="step-short__label">The short version</p>
 
-- Build your prompts from what buyers actually post, and split them into brand-free and branded.
+- Build your prompts from what buyers actually say in sales calls, support data, reviews and forums, and split them into brand-free and branded.
 - Run every prompt in a fresh, logged-out chat across each AI engine that matters for your buyers and record how each one describes you.
 - Run a dedicated AI visibility tool alongside Semrush, because they measure different things.
 
@@ -85,7 +85,7 @@ I recently saw the sharpest version of this with a home-hardware client. They ha
 
 ### Where should your AI visibility audit prompts come from?
 
-From your buyers, not your marketing team. Before I write a single prompt, I run [audience intelligence](/blog/audience-intelligence) — reading the Reddit threads, forums and reviews where your buyers ask questions in their own words. Those questions become the prompts. When there isn’t much public conversation (a lot of B2B buyers don’t post on Reddit about procurement, shocker), I pull from what the buyer publishes instead, like the scoring criteria in an RFP or the session titles at their industry conference.
+From your buyers, not your marketing team. Before I write a single prompt, I run [audience intelligence](/blog/audience-intelligence) — pulling the questions buyers ask in their own words from wherever they ask them. That means sales calls, customer support data, reviews, Reddit threads and industry forums. Those questions become the prompts. When there isn’t much public conversation (a lot of B2B buyers don’t post on Reddit about procurement, shocker), the sales and support data does more of the work, and I also pull from what the buyer publishes, like the scoring criteria in an RFP or the session titles at their industry conference.
 
 Then I split the prompts into two groups:
 
@@ -230,7 +230,7 @@ I didn’t give the setup behind the report enough credit in June, and it’s wh
 - **The brand snapshot.** Spyglasses builds a profile of your brand from a crawl of your site, and the prompts and gap recommendations it suggests are generated from that profile. If it was built off your old positioning, every recommendation points at a business you’re not anymore. (Mine did exactly that after I repositioned LSX this summer. Every high-priority gap was for a service I’d stopped selling.)
 - **Your real prompts, loaded and tagged.** Bring in the audience intelligence prompts from Step 1 and tag each one by audience and topic so you can slice the results later. More prompts means a tighter margin of error on your share of voice.
 - **Key messages.** At the awareness stage nobody asks for a brand by name, so share of voice doesn’t exist yet. Key messages track how often the ideas you want to own show up in answers before a brand is named.
-- **Tracking projects.** These run your prompts every night and they only collect from the day you set them up. Nothing backfills, so every week you wait is trend data you don’t get.
+- **Tracking projects.** These run the prompts you add to them every night, and they only collect from the day you set them up. Nothing backfills, so every week you wait is trend data you don’t get.
 
 ### How to think about monitoring going forward
 
@@ -493,7 +493,7 @@ Use the audience intelligence work from Step 1 to inform every decision you make
 <div class="step-short">
 <p class="step-short__label">The short version</p>
 
-- Your first audit is the baseline, and nightly tracking shows you the patterns.
+- Your first audit is the baseline, and ongoing tracking shows you the patterns.
 - Report recurring sources and distinct counts, and re-run the full audit after big changes or once a quarter.
 
 </div>
@@ -518,8 +518,8 @@ AI citations move around a lot more than the brands AI recommends. In a [Novembe
 
 Two habits keep me honest:
 
-- **Report patterns, not one day.** Look for the sources that keep coming back across weeks of nightly runs, not the list from the day you happened to check.
-- **Count distinct things, not raw hits.** “169 citations” sounds amazing until you realize it’s the same tracked prompts re-running every night. I report how many prompts you’re cited on, how many pages or threads get cited and how many days you were cited out of the days tracked. Those numbers mean something to a leadership team.
+- **Report patterns, not one day.** Look for the sources that keep coming back across weeks of tracking, not the list from the day you happened to check.
+- **Count distinct things, not raw hits.** “169 citations” sounds amazing until you realize it’s the same tracked prompts re-running over and over. I report how many prompts you’re cited on, how many pages or threads get cited and how many days you were cited out of the days tracked. Those numbers mean something to a leadership team.
 
 ### When to re-run the audit
 
