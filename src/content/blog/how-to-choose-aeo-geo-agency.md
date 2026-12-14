@@ -34,7 +34,7 @@ So if you're about to hire an AEO or GEO agency, a consultant or a strategist li
 
 ## Are they looking at your whole AI brand identity?
 
-AI doesn't take your brand's word for it. It forms an identity for your brand based on what the ENTIRE internet has decided you are, which makes your website one voice in a really loud room. Reviews, Reddit threads, comparison articles, even the outdated bio on a dormant social profile all get a say.
+AI doesn't take your brand's word for it. It forms an identity for your brand based on what the ENTIRE internet has decided you are. Reviews, Reddit threads, comparison articles, even the outdated bio on a dormant social profile all get a say.
 
 Before anyone starts pitching placements, they should have the full picture.
 
@@ -110,13 +110,13 @@ Your AI visibility report should explain what the numbers mean:
 - Which sources AI cited, and whether mentions turned into citations
 - What your team should publish or fix next, in priority order
 
-And leadership needs their own version. I always include a custom leadership dashboard, because it gives them the full search story, how AI visibility connects to traditional search, what the latest algorithm shifts mean and confidence that the team is on top of it. Your CMO wants to walk into the meeting knowing what's happening and what the team is doing about it, and forty rows of prompts won't get them there. ([AI visibility for CMOs](/blog/ai-visibility-for-cmos/) goes deeper on this.)
+And leadership needs their own version. I include a custom leadership dashboard, because it gives them the full search story, how AI visibility connects to traditional search, what the latest algorithm shifts mean and confidence that the team is on top of it. Your CMO wants to walk into the meeting knowing what's happening and what the team is doing about it, and forty rows of prompts won't get them there. ([AI visibility for CMOs](/blog/ai-visibility-for-cmos/) goes deeper on this.)
 
 ## Where do their prompts come from?
 
 Most of the surface-level work I see falls apart right here. If the prompt list came out of a brainstorm in a conference room, you're tracking the questions your team THINKS buyers ask. Buyers using AI describe their whole situation in their own words, sometimes across an entire conversation, and a brainstormed list rarely sounds anything like that.
 
-And the audience intelligence engines I have set up continue to provide buyer insights and conversational patterns. I pull from the places buyers actually talk (Reddit threads, reviews, forums and sales calls), and that research becomes the prompts I track. AI visibility without audience intelligence is guessing, and it's the part of this work you can't fake. [The AI Intelligence Loop](/blog/ai-intelligence-loop/) is how I keep the research and the tracking feeding each other.
+And the audience intelligence engines I have set up continue to provide buyer insights and conversational patterns. I pull from the places buyers actually talk (Reddit threads, reviews, forums and sales calls), and that research becomes the prompts I track. AI visibility without audience intelligence is guessing. [The AI Intelligence Loop](/blog/ai-intelligence-loop/) is how I keep the research and the tracking feeding each other.
 
 Then there are grounding searches, the background searches AI runs before it writes an answer. They don't show up in Semrush or any other keyword tool, and they decide which pages are even eligible to be cited. When I pulled the grounding searches for my own brand's tracked questions in December, ChatGPT and Google's AI Mode were searching phrases like these.
 
@@ -172,7 +172,7 @@ Those are two different questions with two different fixes, and one tool's score
 
 - They guarantee rankings, placements or citations in ChatGPT (or anywhere else)
 - The whole report is one blended score
-- The deliverable is a list of prompts and percentages with no strategy behind it, which is just homework for your team
+- The deliverable is a list of prompts and percentages with no strategy behind it
 - Nobody did any audience research before writing the prompts
 - AI visibility is a line item tacked on to another service, and nobody owns the strategy
 - They can't show you a real brand where they've implemented, measured and reported on these KPIs
