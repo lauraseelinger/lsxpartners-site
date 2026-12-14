@@ -76,11 +76,12 @@ And the engines don't agree with each other. A brand can show up well in Gemini 
 
 <div style="background:#eaf1f3;border-left:5px solid #a3bbc3;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.4rem 0;font-size:0.97rem;line-height:1.6;color:#26383f;">
 <div style="font-family:var(--font-heading);font-weight:700;font-size:1.05rem;color:#2f4a53;margin-bottom:4px;">What a blended score can hide</div>
-<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 1 1 16 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.2"/></svg></div><div><strong>The headline score.</strong> A client's SEO tool showed an AI visibility score of 85%, "leading across platforms."</div></div>
-<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><div><strong>The buyer questions.</strong> When I ran the actual questions buyers ask about the problem that brand solves, they had 0% share of voice on 94% of them.</div></div>
+<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 1 1 16 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.2"/></svg></div><div><strong>The blended number.</strong> Across all engines, one of my B2B client's competitors barely moved over the last 30 days (35.4% of answers to 35%).</div></div>
+<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><div><strong>Engine by engine.</strong> That same competitor jumped 15.5 points on Gemini and dropped 9.5 points on ChatGPT. Blended together, the two moves cancel out.</div></div>
+<div style="display:flex;gap:14px;align-items:flex-start;margin:0.85rem 0;"><div style="flex:0 0 22px;margin-top:2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f4a53" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></div><div><strong>The client's lead.</strong> My client is named most often on every engine, but on Google's AI Overviews, buying-stage questions put them just 1.6 points ahead of the next brand.</div></div>
 </div>
 
-You only catch that by looking past the headline number at each question and each engine ([full story in my AEO vs SEO post](/blog/ai-visibility-consultant-vs-seo-agency/)).
+You only catch that by tracking every competitor engine by engine.
 
 **What they should be doing with competitor tracking**
 
@@ -199,4 +200,5 @@ I'm Laura Seelinger, AI visibility strategist and founder of LSX Partners. If yo
 ## Sources
 
 - LSX Partners client data, two B2B brands: daily AI answer tracking across ChatGPT, Gemini and Google AI Overviews, December 2026.
+- LSX Partners client data, one B2B brand: competitor share of AI answers by engine, 30 days ending December 14, 2026, compared with the 30 days before.
 - LSX Partners own-brand tracking: grounding searches run by ChatGPT and Google AI Mode for LSX's tracked prompts, pulled December 14, 2026.
