@@ -42,7 +42,7 @@ So before anyone starts pitching placements, they should be able to tell you wha
 
 To do that, you need proper tracking. My retainer clients are set up for daily prompt tracking, so we can see exactly how they show up on each engine and how they compare to their competitors.
 
-Daily matters because AI answers move around a LOT more than people expect. For example, if I were only looking at one day of data, I would state that a client I was auditing never gets mentioned when buyers ask about cutting processing fees. But when I look at the patterns over time, I see ChatGPT and Gemini each naming the brand on 43% of the days. Across two software brands I track, whether the brand got named changed from day to day on 50% of the question-and-engine pairs for one and 61% for the other.
+Daily matters because AI answers move around a LOT more than people expect. For example, if I were only looking at one day of data, I would state that a B2B client I was auditing never gets mentioned on one of their key buyer questions. But when I look at the patterns over time, I see ChatGPT and Gemini each naming the brand on 43% of the days. For two B2B brands I track, whether the brand got named changed from day to day on 50% of the question-and-engine pairs for one and 61% for the other.
 
 So if an agency runs each prompt once, or checks in once a quarter, and then tells you you're "never" showing up somewhere, ask how many days of data that's based on.
 
@@ -113,5 +113,5 @@ I'm Laura Seelinger, AI visibility strategist and founder of LSX Partners. If yo
 
 ## Sources
 
-- LSX Partners client data, two software brands: daily AI answer tracking across ChatGPT, Gemini and Google AI Overviews, December 2026.
+- LSX Partners client data, two B2B brands: daily AI answer tracking across ChatGPT, Gemini and Google AI Overviews, December 2026.
 - LSX Partners own-brand tracking: grounding searches run by ChatGPT and Google AI Mode for LSX's tracked prompts, pulled December 14, 2026.
