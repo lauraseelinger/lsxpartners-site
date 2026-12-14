@@ -10,14 +10,12 @@ heroImage: "/images/blog/how-to-audit-ai-visibility.jpg"
 faqs:
   - question: "How do you run a basic AI visibility prompt audit?"
     answer: "Write your prompts from the questions your buyers actually ask, split into brand-free prompts (no brand named) and branded prompts. Run each one in a fresh, logged-out chat across ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google AI Overviews and Bing, then record how each engine describes your brand, which category it puts you in, any factual errors and whether you show up at all on the brand-free prompts."
-  - question: "What are grounding searches and why do they matter?"
-    answer: "Grounding searches are the queries an AI engine types into a search engine in the background before it writes an answer. A page can only be retrieved, and so cited, for the words those searches use. They don't show up in Semrush or any keyword tool, which is why a brand can look strong in SEO data and still be absent from the searches that decide AI citations."
   - question: "How many AI engines should an AI visibility audit cover?"
     answer: "I run seven: ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google AI Overviews and Bing's AI answer. Each one re-ranks a different search index (Claude uses Brave, ChatGPT and Copilot use Bing, Gemini and AI Overviews use Google), so they cite different sources and visibility on one rarely transfers to the others."
   - question: "What does AI extractability actually mean?"
     answer: "When AI reads your site, it looks for self-contained answer blocks it can pull and cite. A 50-100 word passage that completely answers one specific question is exactly what it's looking for. Before structure matters, AI has to be able to reach the page at all, so check robots.txt, your CDN's bot settings and whether your content renders without JavaScript."
   - question: "Do Semrush and Spyglasses measure the same thing?"
-    answer: "No. Semrush measures AI share of voice based on traditional search data, which tells you about competitive perception and demand. Spyglasses runs your tracked prompts through the AI engines and records who gets cited, the grounding searches and how accurately AI describes your brand. They answer different questions, so I use both."
+    answer: "No. Semrush measures AI share of voice based on traditional search data, which tells you about competitive perception and demand. Spyglasses runs your tracked prompts through the AI engines and records who gets cited and how accurately AI describes your brand. They answer different questions, so I use both."
   - question: "How should you monitor AI visibility after the audit?"
     answer: "Treat the first audit as your baseline, then track the same prompts nightly so you see patterns instead of one day's snapshot. AI citations change day to day, so report recurring sources and distinct counts (prompts where you're cited, days cited) instead of raw citation totals, and re-run the full audit after major site changes or once a quarter."
 ---
@@ -26,20 +24,16 @@ import StepNav from '../../components/StepNav.astro';
 import SourceWeb from '../../components/SourceWeb.astro';
 
 
-I’m going to walk you through exactly how I’d audit a brand’s AI visibility from scratch as an AI visibility expert. Not the theory — the actual process, the tools I’m using right now (updated December 2026, heading into 2027) and what to do with what you find.
+I’m going to walk you through exactly how I’d audit a brand’s AI visibility from scratch as an AI visibility expert. Not the theory — the actual process, the tools I’m using right now and what to do with what you find.
 
 <div class="post-lede" style="background:#f4ece0;border-left:5px solid #b55434;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.6rem 0;">
 
-An AI visibility audit is a structured check of how AI engines like ChatGPT, Gemini, Claude and Perplexity describe your brand, whether they mention or cite you when buyers ask questions in your category, which sources they trust instead and whether they can even reach your site. It has three parts: a prompt audit built from real buyer questions, a dedicated tracking tool for citations and grounding searches, and a technical check of what AI crawlers can access.
+An AI visibility audit is a structured check of how AI engines like ChatGPT, Gemini, Claude and Perplexity describe your brand, whether they mention or cite you when buyers ask questions in your category, which sources they trust instead and whether they can even reach your site. It has three parts: a prompt audit built from real buyer questions, a dedicated tool that tracks who AI cites and a technical check of what AI crawlers can access.
 
 </div>
 
-To be transparent, the tools I reference in this guide are what I’m using at the time I’m writing it. I first published this in June 2026 and I’ve already rebuilt big chunks of my process since then.
-
 <details class="deep-dive">
 <summary><h3>What changed in my AI visibility audit since June 2026?</h3></summary>
-
-Six months of running this process on real clients taught me a lot, and a few things I wrote the first time were flat-out incomplete. The short version:
 
 - **Three engines wasn’t enough.** I now run every audit across seven: ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google AI Overviews and Bing. Each one pulls from a different search index, so they disagree with each other more than you’d think.
 - **The prompts come from audience intelligence first.** If I write the prompts myself, I’m testing how I think buyers talk. If I pull them from what buyers actually post, I’m testing how they ACTUALLY talk.
@@ -55,7 +49,7 @@ Six months of running this process on real clients taught me a lot, and a few th
 **What you'll learn in this guide**
 
 <StepNav steps={[
-    { n: 1, title: "Find out what AI actually thinks about your brand", blurb: "Build prompts from real buyer questions, run them across seven AI engines and see what grounding searches reveal that keyword tools don't.", href: "#step-1-find-out-what-ai-actually-thinks-about-your-brand" },
+    { n: 1, title: "Find out what AI actually thinks about your brand", blurb: "Build prompts from real buyer questions, run them across seven AI engines and see what AI says that keyword tools can't show you.", href: "#step-1-find-out-what-ai-actually-thinks-about-your-brand" },
     { n: 2, title: "Audit your site for AI extractability", blurb: "Check whether AI can reach your site, then whether your content is structured for AI to extract and cite. Fix it before you make anything new.", href: "#step-2-audit-your-site-for-ai-extractability-not-just-seo" },
     { n: 3, title: "Map where you exist outside your own site", blurb: "The full source pool AI pulls from to build your brand identity, and how to find your gaps.", href: "#step-3-map-where-you-exist-outside-your-own-site" },
     { n: 4, title: "Prioritize by platform based on your audience", blurb: "How each AI platform decides what to cite (including Claude and Copilot), and how to make practical prioritization calls.", href: "#step-4-prioritize-by-platform-based-on-your-audience" },
@@ -73,7 +67,7 @@ Six months of running this process on real clients taught me a lot, and a few th
 
 - Build your prompts from what buyers actually post, and split them into brand-free and branded.
 - Run every prompt in a fresh, logged-out chat across seven AI engines and record how each one describes you.
-- Use a tracking tool for grounding searches, because no keyword tool shows them.
+- Run a dedicated AI visibility tool alongside Semrush, because they measure different things.
 
 </div>
 
@@ -104,7 +98,7 @@ If you only test branded prompts, you’ll feel great about yourself and learn a
 
 Open ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google (for AI Overviews) and Bing. To run your [prompt audit](/blog/ai-visibility-audit), enter the same set of queries across all seven and document what comes back.
 
-The setup matters more than it sounds. Use a private window, logged out or on a clean account with memory turned off, and start a new chat for every prompt so your history doesn’t personalize the answer. Keep your location fixed for the whole run (I use a VPN set to the same city for every client). And watch the free-tier caps, because a few of these tools switch you to a smaller model after a handful of messages without telling you, and then half your run is measuring a different engine.
+Use a private window, logged out or on a clean account with memory turned off, and start a new chat for every prompt so your history doesn’t personalize the answer. Keep your location fixed for the whole run (I use a VPN set to the same city for every client). And watch the free-tier caps, because a few of these tools switch you to a smaller model after a handful of messages without telling you, and then half your run is measuring a different engine.
 
 You’re looking for:
 
@@ -116,17 +110,11 @@ You’re looking for:
 
 That last question is the one that can either make or break your day. A brand can have invested years in a category and be completely invisible to AI for the searches related to it. Talk about a 2026 marketer’s nightmare.
 
-### What are grounding searches and why do they matter
-
-Grounding searches are the queries AI platforms run in the background to retrieve information before generating a response. When you run a prompt audit manually, as I laid out above, you’re seeing the surface of AI search. What you can’t see without a dedicated tool are grounding searches. These are not search terms that any human would type in, so they haven’t been on the radar of your content strategy, but now they’re incredibly important because they directly determine whether AI cites you.
+### Why doesn’t your SEO data match what AI says about you?
 
 When I ran an audit with [Spyglasses, a dedicated AI visibility tool,](https://www.spyglasses.io/en) for a client alongside their Semrush data, Semrush showed them leading their category at 85% share of voice. Spyglasses showed 0% share of voice on the single most important query for their business. How are the two so different?
 
-Well, it’s not that Semrush is wrong, it’s just measuring something different than whether AI understands your brand for the specific problem you exist to solve. Spyglasses surfaced 31 grounding searches my client was absent from entirely. Semrush showed none of them.
-
-Those searches are now your starting point — not your keyword rankings or traffic.
-
-Since June I’ve also figured out that a single Spyglasses report only grounds a handful of prompts (about five per report). That’s plenty to show you the problem, but nowhere near enough to plan content around. So I track the full prompt set nightly now, which pulls the actual searches each engine runs night after night, and for the prompts that still aren’t covered I run them through the engines myself with web search turned on and log every search they make.
+Well, it’s not that Semrush is wrong, it’s just measuring something different than whether AI understands your brand for the specific problem you exist to solve.
 
 ### Do AI engines always search the web before they answer?
 
@@ -187,7 +175,7 @@ Here’s what AI-extractable content actually requires:
 
 Every key concept on your site should have a plain-language definition written as a self-contained 50-100 word passage. Not in paragraph three, not speckled across sections — you need one question and one answer.
 
-For example, scroll up in this article and notice how I defined grounding searches as “the queries AI platforms run in the background to retrieve information before generating a response.” That’s a definition block — one concept, plain-language answer, fully self-contained. The header is “What are grounding searches and why do they matter” directly above it. That, my friends, is a heading plus a definition written in exactly the structure AI looks for.
+For example, scroll up to the shaded box at the top of this article and notice how I defined an AI visibility audit as “a structured check of how AI engines like ChatGPT, Gemini, Claude and Perplexity describe your brand.” That’s a definition block — one concept, plain-language answer, fully self-contained. That, my friends, is a definition written in exactly the structure AI looks for.
 
 </details>
 
@@ -225,21 +213,19 @@ Your brand name, description and services need to read the same way across every
 
 If you already have the Semrush toolkit, with the info we’ve reviewed in this article, you will hopefully be able to look at the information it’s giving you in more granularity now. Take note of the side-by-side view of your[AI visibility and traditional SEO rankings](/blog/ai-citation-tracking-marketing-agencies).
 
-However, be mindful that it measures AI share of voice based on traditional search so it won’t show the grounding searches that AI uses to understand your brand for the specific problem(s) you exist to solve.
+However, be mindful that it measures AI share of voice based on traditional search so it won’t show you how AI actually understands your brand for the specific problem(s) you exist to solve.
 
 ### Spyglasses
 
-A dedicated AI visibility audit tool, Spyglasses provides a point-in-time audit with the complete view of how AI understands your brand, what grounding searches you’re absent from and how you compare to competitors. This info is gold because it becomes your list of what needs fixing.
+A dedicated AI visibility audit tool, Spyglasses provides a point-in-time audit with the complete view of how AI understands your brand, which sources it cites instead of you and how you compare to competitors. This info is gold because it becomes your list of what needs fixing.
 
-This is the tool that surfaced 31 grounding searches my client was absent from entirely — searches that Semrush doesn’t show.
-
-It’s also what showed 0% share of voice on their most important query while Semrush was showing 85%. I’m no mathematician, but I know that’s not anything close to the same equation.
+It’s what showed 0% share of voice on their most important query while Semrush was showing 85%. I’m no mathematician, but I know that’s not anything close to the same equation.
 
 If you want my top recommendation for you — but I know only less than 10% will do this part today? Run a Spyglasses audit before you do anything else in this guide. It’s worth the additional fee to your stack because the findings directly inform every step that follows — what to fix on your site, where you need to build presence, which platforms matter most for your specific brand. The audit is the literal map.
 
 ### What should you set up in Spyglasses beyond the report?
 
-The report is the snapshot. The setup behind it is what makes the numbers worth trusting over time, and I didn’t give it enough credit in June.
+I didn’t give the setup behind the report enough credit in June, and it’s what makes the numbers worth trusting over time.
 
 - **The brand snapshot.** Spyglasses builds a profile of your brand from a crawl of your site, and the prompts and gap recommendations it suggests are generated from that profile. If it was built off your old positioning, every recommendation points at a business you’re not anymore. (Mine did exactly that after I repositioned LSX this summer. Every high-priority gap was for a service I’d stopped selling.)
 - **Your real prompts, loaded and tagged.** Bring in the audience intelligence prompts from Step 1 and tag each one by audience and topic so you can slice the results later. More prompts means a tighter margin of error on your share of voice.
@@ -336,7 +322,7 @@ Subscription content is an emerging cited source, particularly on Perplexity as 
 <details class="deep-dive">
 <summary><h3>Industry directories and listings</h3></summary>
 
-If applicable, directories like Clutch, UpCity, ThomasNet for manufacturing and Capterra for software are heavily weighted third-party signals for the grounding queries that directly feed AI citations.
+If applicable, directories like Clutch, UpCity, ThomasNet for manufacturing and Capterra for software are heavily weighted third-party signals that directly feed AI citations.
 
 </details>
 
@@ -357,7 +343,7 @@ That is where AI brand identities come from. While your brand may not be as extr
 <div class="step-short">
 <p class="step-short__label">The short version</p>
 
-- Every engine searches a different index and cites different sources, so visibility on one rarely carries over to another.
+- Every engine searches a different index and cites different sources, so visibility on one rarely transfers to another.
 - Start with the platforms you’re already closest to winning, then expand.
 
 </div>
@@ -518,7 +504,7 @@ You already have the tools from Step 2. This step is about turning them from a o
 
 ### Build your baseline
 
-The Spyglasses audit from Step 2 is now your AI visibility baseline. Document the share of voice numbers, the grounding searches you're absent from and the competitor comparison. Save the report somewhere your whole team can access, because you'll be comparing against it every time you run the audit again.
+The Spyglasses audit from Step 2 is now your AI visibility baseline. Document the share of voice numbers, the sources AI cites instead of you and the competitor comparison. Save the report somewhere your whole team can access, because you'll be comparing against it every time you run the audit again.
 
 If you're using the Semrush AI Toolkit alongside it, baseline that too. Your AI share of voice and the side-by-side comparison with your traditional SEO rankings are going to move at different speeds over time, and watching both gives you a more complete picture of what's actually working.
 
@@ -566,7 +552,7 @@ While I don’t believe anyone can guarantee specific results with how fast the 
 
 Nobody can tell you exactly what 2027 holds for AI search (and if someone tells you they can, check what they’re selling). These are the three things I’m building into every audit going forward:
 
-- **AI agents that buy, not just answer.** Assistants are starting to compare and purchase on a shopper’s behalf, which means price, stock and product details need to be readable by a machine, not just pretty for a person. I wrote about [what agentic commerce means for different kinds of brands](/blog/agentic-commerce-by-brand-type).
+- **AI agents that shop for your buyers.** Assistants are starting to compare and purchase on a shopper’s behalf, which means price, stock and product details need to be readable by a machine, not just pretty for a person. I wrote about [what agentic commerce means for different kinds of brands](/blog/agentic-commerce-by-brand-type).
 - **First-party data from the platforms.** Businesses in ChatGPT is the first real look inside one engine. I expect more of these, and the brands that already have a baseline will be the ones who can actually read them.
 - **Copilot and Bing for B2B.** If your buyers work inside Microsoft tools all day, that’s where a lot of their AI questions are happening, and most of the industry is still only checking Google.
 
@@ -601,7 +587,7 @@ My biggest piece of advice is to figure it out now, while most of your peers are
 
 ## Sources
 
-- LSX Partners client data, med tech client: grounding-search probe across ChatGPT, Gemini and Claude (61 prompts, 2 runs per engine, October 2026) and Reddit advocate citation tracking (July 23 to December 2, 2026).
+- LSX Partners client data, med tech client: web search test across ChatGPT, Gemini and Claude (61 prompts, 2 runs per engine, October 2026) and Reddit advocate citation tracking (July 23 to December 2, 2026).
 - [Ahrefs, "The 50 Most-Cited Websites in Perplexity"](https://ahrefs.com/blog/most-cited-domains-perplexity/) (November 2026 data) — Reddit at 24.6% mention share among Perplexity's top 50 cited sources.
 - [Profound, "AI Platform Citation Patterns"](https://www.tryprofound.com/blog/ai-platform-citation-patterns) (data August 2024 to June 2025) — Reddit at 46.7% of Perplexity's top 10 source share and 6.6% of all Perplexity citations.
 - [Profound, "The Data on Reddit and AI Search"](https://tryprofound.com/blog/the-data-on-reddit-and-ai-search) (data August 2024 to October 2025) — 4 billion+ citations; Reddit the most-cited domain across all tracked engines at 3.11%.
