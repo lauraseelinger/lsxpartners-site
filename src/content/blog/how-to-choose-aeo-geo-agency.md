@@ -153,7 +153,7 @@ Schema, FAQ blocks and answer-first formatting matter too, but they're the easy 
 3. "How will we know it's working?"
 4. "How will you figure out what our buyers ask?"
 5. "What happens after the audit?"
-6. "Will you look past our content to our navigation and site structure?"
+6. "Will you review our site's navigation and page structure, or just our content?"
 7. "How will you explain this to our leadership?"
 
 If they have a demo client or an anonymized report, ask them to walk you through it. Ten minutes inside a real report will tell you more than the whole sales deck.
