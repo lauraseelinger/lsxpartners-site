@@ -1,43 +1,69 @@
 ---
-title: "How to audit your AI visibility: a step-by-step guide"
-description: "How to audit your AI visibility from scratch: the actual process, the real tools, and what to do with what you find — an actual action plan."
+title: "How to Run an AI Visibility Audit in 2027: A Step-by-Step Guide"
+description: "How to run an AI visibility audit in 2027: build prompts from real buyer questions, test up to seven AI engines, check what crawlers can reach, then track it over time."
 pubDate: 2026-06-08
+updatedDate: 2026-12-17
 register: punchy-personal
-tags: ["guides", "ai-visibility"]
+tags: ["guides", "ai-visibility", "ai visibility audit", "aeo audit", "geo audit"]
 sectioned: true
 heroImage: "/images/blog/how-to-audit-ai-visibility.jpg"
 faqs:
-  - question: "How do you run a basic prompt audit?"
-    answer: "Open ChatGPT, Perplexity and Gemini. To run your prompt audit, enter the same set of queries across all three and document what comes back. You’re looking for:"
-  - question: "What are grounding searches and why do they matter?"
-    answer: "When you run a prompt audit manually, as I laid out above, you’re seeing the surface of AI search. What you can’t see without a dedicated tool are grounding searches. These are not search terms that any human would type in, so they haven’t been on the radar of your content strategy, but now they’re incredibly important because they directly determine whether AI cites you."
+  - question: "How do you run a basic AI visibility prompt audit?"
+    answer: "Write your prompts from the questions your buyers actually ask, split into brand-free prompts (no brand named) and branded prompts. If you don’t have a dedicated AI visibility tool, run each one by hand in a fresh, logged-out chat across ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google AI Overviews and Bing, then record how each engine describes your brand, which category it puts you in, any factual errors and whether you show up at all on the brand-free prompts."
+  - question: "How many AI engines should an AI visibility audit cover?"
+    answer: "It depends on the client and their buyers, but audits may be run across up to seven: ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google AI Overviews and Bing's AI answer. Each one re-ranks a different search index (Claude uses Brave, ChatGPT and Copilot use Bing, Gemini and AI Overviews use Google), so they cite different sources and visibility on one rarely transfers to the others."
   - question: "What does AI extractability actually mean?"
-    answer: "When AI reads your site, it looks for self-contained answer blocks it can pull and cite. (First, a gut-check: AI can only read a site it can actually reach, so [make sure you're not blocking the crawlers](/blog/cloudflare-blocking-ai-crawlers) before you worry about structure.) Unfortunately, the human-centered narrative that takes three paragraphs to make a single point is hard for AI to use, as depressing as that sounds for copywriters. A 50-100 word passage that completely answers one specific question is exactly what it’s looking for."
-  - question: "How should you think about monitoring going forward?"
-    answer: "The Spyglasses visibility report you run today becomes your AI visibility baseline. Then set up a cadence of running a new audit — when you’ve made significant changes like new content is published, the site is restructured or you’ve expanded your presence to new platforms."
+    answer: "When AI reads your site, it looks for self-contained answer blocks it can pull and cite. A 50-100 word passage that completely answers one specific question is exactly what it's looking for. Before structure matters, AI has to be able to reach the page at all, so check robots.txt, your CDN's bot settings and whether your content renders without JavaScript."
+  - question: "How should you monitor AI visibility after the audit?"
+    answer: "Treat the first audit as your baseline, then track the same prompts every day so you see patterns instead of one day's snapshot. AI citations change day to day, so report recurring sources and distinct counts (prompts where you're cited, days cited) instead of raw citation totals, and re-run the full audit after major site changes or once a quarter."
 ---
 
 import StepNav from '../../components/StepNav.astro';
-import SourceWeb from '../../components/SourceWeb.astro';
 
 
-I’m going to walk you through exactly how I’d audit a brand’s AI visibility from scratch as an AI visibility expert. Not the theory — the actual process, the tools I’m using right now (June 2026) and what to do with what you find.
+I’m going to walk you through exactly how I’d audit a brand’s AI visibility from scratch as an AI visibility expert. Not the theory — the actual process, the tools I’m using right now and what to do with what you find.
 
-To be transparent, the tools I reference in this guide are what I’m using at the time I’m writing it. This space is moving fast enough that I’ve already swapped out parts of my toolkit and my process three times in the past six months. I’m going to be upfront about all of this with you because I believe that transparency is actually the point — everyone in this space is figuring this out in real time.
+<div class="post-lede" style="background:#f4ece0;border-left:5px solid #b55434;border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.6rem 0;">
+
+An AI visibility audit is a structured check of how AI engines like ChatGPT, Gemini, Claude and Perplexity describe your brand, whether they mention or cite you when buyers ask questions in your category, which sources they trust instead and whether they can even reach your site. It has three parts: a prompt audit built from real buyer questions, a dedicated tool that tracks who AI cites and a technical check of what AI crawlers can access.
+
+</div>
+
+<details class="deep-dive">
+<summary><h3>What changed in my AI visibility audit since June 2026?</h3></summary>
+
+- **Up to seven engines.** Depending on the client and their buyers, audits may be run across seven engines: ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google AI Overviews and Bing.
+- **A point-in-time report is a snapshot.** I now set up ongoing tracking on the prompts that matter most, because AI citations shift from one day to the next and one report can mislead you in either direction.
+- **Retrievability comes before content.** Before I look at a single paragraph, I check whether AI crawlers can reach the site.
+- **Long-form YouTube over Shorts.** The data from client work pointed to long-form, and I updated Step 5 to match.
+
+</details>
+
+<div id="steps">
 
 **What you'll learn in this guide**
 
 <StepNav steps={[
-    { n: 1, title: "Find out what AI actually thinks about your brand", blurb: "Run a prompt audit across ChatGPT, Perplexity and Gemini \u2014 and see what grounding searches reveal that keyword tools don't.", href: "#step-1-find-out-what-ai-actually-thinks-about-your-brand" },
-    { n: 2, title: "Audit your site for AI extractability", blurb: "Check whether your existing content is structured for AI to extract and cite, and fix it before you make anything new.", href: "#step-2-audit-your-site-for-ai-extractability-not-just-seo" },
+    { n: 1, title: "Find out what AI actually thinks about your brand", blurb: "Build prompts from real buyer questions, run them across up to seven AI engines and see what AI says that keyword tools can't show you.", href: "#step-1-find-out-what-ai-actually-thinks-about-your-brand" },
+    { n: 2, title: "Audit your site for AI extractability", blurb: "Check whether AI can reach your site, then whether your content is structured for AI to extract and cite. Fix it before you make anything new.", href: "#step-2-audit-your-site-for-ai-extractability-not-just-seo" },
     { n: 3, title: "Map where you exist outside your own site", blurb: "The full source pool AI pulls from to build your brand identity, and how to find your gaps.", href: "#step-3-map-where-you-exist-outside-your-own-site" },
-    { n: 4, title: "Prioritize by platform based on your audience", blurb: "How each AI platform decides what to cite, and how to make practical prioritization calls.", href: "#step-4-prioritize-by-platform-based-on-your-audience" },
-    { n: 5, title: "Build or optimize content for the gaps", blurb: "Where to expand \u2014 Reddit, YouTube and third-party directories as AI visibility channels.", href: "#step-5-build-or-optimize-content-for-the-gaps" },
-    { n: 6, title: "Set up monitoring so you're not flying blind", blurb: "The tools I'm actually using in June 2026, and a monitoring cadence that flags when things change.", href: "#step-6-set-up-monitoring-so-youre-not-flying-blind" }
+    { n: 4, title: "Prioritize by platform based on your audience", blurb: "How each AI platform decides what to cite and how to make practical prioritization calls.", href: "#step-4-prioritize-by-platform-based-on-your-audience" },
+    { n: 5, title: "Build or optimize content for the gaps", blurb: "Where to expand \u2014 YouTube, third-party directories and Reddit, the most-cited site on Perplexity.", href: "#step-5-build-or-optimize-content-for-the-gaps" },
+    { n: 6, title: "Set up monitoring so you're not flying blind", blurb: "The tools I'm using heading into 2027, ongoing tracking and a cadence that flags when things change.", href: "#step-6-set-up-monitoring-so-youre-not-flying-blind" }
 ]} />
+
+</div>
 
 
 ## STEP 1: FIND OUT WHAT AI ACTUALLY THINKS ABOUT YOUR BRAND
+
+<div class="step-short">
+
+- Build your prompts from what buyers actually say in sales calls, support data, reviews and forums, and split them into brand-free and branded.
+- Run the prompts through a dedicated AI visibility tool.
+- If you don’t have a tool yet, run every prompt by hand in a fresh, logged-out chat on each AI engine that matters for your buyers and record how each one describes you.
+
+</div>
 
 **Do this before you touch ANY content.**
 
@@ -45,15 +71,36 @@ Why? AI doesn’t serve up your brand the way Google does. It isn’t just crawl
 
 That identity gets built whether you participate in the process or not and it matters a heck of a lot more than your homepage copy does when it comes to AI.
 
-I ran an [audience intelligence audit](/blog/what-your-ai-visibility-score-cant-tell-you) on Libbey a while back and what AI had decided about them had almost nothing to do with the brand narrative on their website (one that I actively participated in and wrote!). Their AI identity was built around “budget-friendly” and “dishwasher safe.” Not the timeless design and entertaining vibe the brand pushes in copy and creative assets — which is really unfortunate because I was a part of multiple photoshoots that required significant investment, where that’s literally all we portrayed — and those photos are still used across the website and product listings. None of the language the marketing team (or I) wrote was included in the identity. But what was included is the stuff their customers have been saying in reviews and forums for years — and the brand is 183 years old so...that’s a lot of material to go off of.
+I recently saw this with a home-hardware client. They have a product built to solve one specific problem, and during my first AI visibility prompt audit, the report shows that when AI is asked a question the way a buyer in early discovery actually asks — describing the problem in their own words — the product didn’t show up in a single AI engine. But the moment the system the product integrates with is mentioned, the way someone already familiar with the brand would search, my client’s presence jumped to 75% of the engines. The content isn’t missing, it’s just not structured in the language REAL BUYERS use before they know your product or brand. You don't find that sort of gap in your keyword audit, and that's why audience intelligence must come before content.
 
-This problem is not only applicable to Libbey, it’s impacting every brand.
+### Where should your AI visibility audit prompts come from?
 
-I recently saw the sharpest version of this with a home-hardware client. They have a product built to solve one specific problem, and during my first AI visibility prompt audit, the report shows that when AI is asked a question way a buyer in early discovery actually asks — describing the problem in their own words — the product showed up in zero of four AI engines. But the moment the system the product integrates with is mentioned, the way someone already familiar with the brand would search, my client’s presence jumped to three of four. The content isn’t missing, it’s just not structured in the language REAL BUYERS use before they know your product or brand. That gap is invisible to every keyword tool, and it's exactly why audience intelligence comes before content.
+From your buyers, not your marketing team. Before I write a single prompt, I run [audience intelligence](/blog/audience-intelligence) and pull the questions buyers ask in their own words from wherever they ask them.
 
-### How to run a basic prompt audit
+<ul class="icon-list">
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><strong>Sales calls.</strong> The questions prospects ask before they sign.</span></li>
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg></span><span><strong>Customer support data.</strong> The questions customers ask after they buy.</span></li>
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span><strong>Reviews.</strong> The words customers use to describe the problem you solved for them.</span></li>
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><strong>Community forums.</strong> Where buyers ask each other for recommendations. Reddit is also the most-cited site on Perplexity.</span></li>
+<li><span class="icon-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span><span><strong>What the buyer publishes.</strong> The scoring criteria in an RFP or the session titles at their industry conference. This helps most with B2B buyers who don’t post much in public.</span></li>
+</ul>
 
-Open ChatGPT, Perplexity and Gemini. To run your [prompt audit](/blog/ai-visibility-audit), enter the same set of queries across all three and document what comes back. You’re looking for:
+Those questions become the prompts.
+
+Then I split the prompts into two groups:
+
+- **Brand-free prompts** name no brand at all. “What’s the best way to [solve the problem your product solves] on a tight budget?” This is how buyers ask before they know you exist, so these results matter most.
+- **Branded prompts** name you or a competitor. Head-to-head comparisons, pricing, “is [brand] worth it.” These tell you how AI describes you once someone already has your name.
+
+If you only test branded prompts, you’ll feel great about yourself and learn almost nothing.
+
+### How do you run a prompt audit without an AI visibility tool?
+
+If you don’t have a dedicated tool yet, you can run the [prompt audit](/blog/ai-visibility-audit) by hand. Open ChatGPT, Claude, Perplexity, Gemini, Microsoft Copilot, Google (for AI Overviews) and Bing, enter the same set of queries in the ones that matter for your buyers and document what comes back.
+
+Use a private window, logged out or on a clean account with memory turned off, and start a new chat for every prompt so your history doesn’t personalize the answer. Keep your location fixed for the whole run.
+
+You’re looking for:
 
 - How does each platform describe your brand?
 - What category do they put you in?
@@ -61,83 +108,116 @@ Open ChatGPT, Perplexity and Gemini. To run your [prompt audit](/blog/ai-visibil
 - Are there factual errors in how they describe you?
 - Are you mentioned at all for the queries your customers are actually asking?
 
-That last question is the one that can either make or break your day. A brand can have invested years in a category and be completely invisible to AI for the searches related to it. Talk about a 2026 marketer’s nightmare.
+That last question is the one that marketing leaders should pay the most attention to. A brand can have invested years in a category and be completely invisible to AI for the searches related to it.
 
-### What are grounding searches and why do they matter
+### Why doesn’t your SEO data match what AI says about you?
 
-When you run a prompt audit manually, as I laid out above, you’re seeing the surface of AI search. What you can’t see without a dedicated tool are grounding searches. These are not search terms that any human would type in, so they haven’t been on the radar of your content strategy, but now they’re incredibly important because they directly determine whether AI cites you.
+When I ran an audit with a dedicated AI visibility tool for a client alongside their Semrush data, Semrush showed them leading their category at 85% share of voice. The AI visibility tool showed 0% share of voice on the single most important query for their business. How are the two so different?
 
-When I ran an audit with [Spyglasses, a dedicated AI visibility tool,](https://www.spyglasses.io/en) for a client alongside their Semrush data, Semrush showed them leading their category at 85% share of voice. Spyglasses showed 0% share of voice on the single most important query for their business. How are the two so different?
+Well, it’s not that Semrush is wrong, it’s just measuring something different than whether AI understands your brand for the specific problem you exist to solve.
 
-Well, it’s not that Semrush is wrong, it’s just measuring something different than whether AI understands your brand for the specific problem you exist to solve. Spyglasses surfaced 31 grounding searches my client was absent from entirely. Semrush showed none of them.
+**Read more:** [**What your AI visibility score can’t tell you**](/blog/what-your-ai-visibility-score-cant-tell-you)
 
-Those searches are now your starting point — not your keyword rankings or traffic.
-
-**Read more:**[**What your AI visibility score can’t tell you**](/blog/what-your-ai-visibility-score-cant-tell-you)
+<p class="back-to-steps"><a href="#steps">↑ Back to all six steps</a></p>
 
 ## STEP 2: AUDIT YOUR SITE FOR AI EXTRACTABILITY (NOT JUST SEO)
 
-After you learn your brand is not represented in AI accurately, the most important thing to do is to NOT create NEW content. The first thing you have to do is more boring — you need to audit the current content. Because new content on top of a broken foundation is a little bit like polishing a turd, or putting lipstick on a pig (no offense — your content is probably great in the traditional sense, but like I said, we have to rewrite the script).
+<div class="step-short">
 
-### What AI extractability actually means
+- Confirm AI crawlers can reach your pages before you touch any copy.
+- Rework existing pages into self-contained answer blocks with descriptive headings, FAQs and schema.
+- Set up prompt tracking before you make any strategic decisions.
 
-When AI reads your site, it looks for self-contained answer blocks it can pull and cite. Unfortunately, the human-centered narrative that takes three paragraphs to make a single point is hard for AI to use, as depressing as that sounds for copywriters. A 50-100 word passage that completely answers one specific question is exactly what it’s looking for.
+</div>
 
-I didn’t say you or your team would like every step of this process, it’s probably going to piss some people off, actually.
+After you learn your brand is not represented in AI accurately, the most important thing to do is to NOT create NEW content. The first thing you have to do is more boring — you need to audit the current content. Because new content on top of a broken foundation is a little bit like polishing a turd.
+
+### Can AI crawlers actually reach your site?
+
+If the structure isn't designed for AI extractability, the other updates won't matter.
+
+- **robots.txt.** Make sure it isn’t blocking AI crawlers.
+- **Bot settings.** Check whether your host or CDN blocks AI bots, since [Cloudflare now blocks some of them by default](/blog/cloudflare-blocking-ai-crawlers) on new domains.
+- **JavaScript.** Content that only loads with JavaScript can look blank to AI crawlers.
+- **Navigation.** Label pages the way your buyers phrase their questions.
+
+### Do your page titles and meta descriptions matter for AI?
+
+More than they did a year ago. Each page’s title and description should state plainly what the page answers, in the words a buyer would use.
+
+### What does AI extractability actually mean?
+
+When AI reads your site, it looks for self-contained answer blocks it can pull and cite. Unfortunately, the human-centered narrative that takes three paragraphs to make a single point is hard for AI to use. A 50-100 word passage that completely answers one specific question is exactly what it’s looking for.
 
 You have to think about the fact that, when someone asks ChatGPT a question, it isn’t going to summarize your entire 2,000-word blog post. It’s going to find the specific paragraph that answers the specific question and pull that. If your content isn’t written in extractable units, AI has nothing clean to grab.
 
 Here’s what AI-extractable content actually requires:
 
-#### Q&A structure and definition blocks
+<details class="deep-dive">
+<summary><h4>What is a definition block, and why does AI cite it?</h4></summary>
 
 Every key concept on your site should have a plain-language definition written as a self-contained 50-100 word passage. Not in paragraph three, not speckled across sections — you need one question and one answer.
 
-For example, scroll up in this article and notice how I defined grounding searches as “the queries AI platforms run in the background to retrieve information before generating a response.” That’s a definition block — one concept, plain-language answer, fully self-contained. The header is “What are grounding searches and why do they matter” directly above it. That, my friends, is a heading plus a definition written in exactly the structure AI looks for.
+For example, scroll up to the shaded box at the top of this article and notice how I defined an AI visibility audit as “a structured check of how AI engines like ChatGPT, Gemini, Claude and Perplexity describe your brand.” That’s a definition block — one concept, plain-language answer, fully self-contained. That, my friends, is a definition written in exactly the structure AI looks for.
 
-#### FAQs
+</details>
+
+<details class="deep-dive">
+<summary><h4>Why do FAQs help AI cite your pages?</h4></summary>
 
 You’re going to start adding more FAQs than feels comfortable. Every question your customer has ever asked, every objection they’ve ever raised, every comparison they’ve ever made. If it’s a question that exists somewhere on the internet about your category, it belongs in your FAQ.
 
-#### Clear H2 and H3 headings that describe what each section actually answers
+</details>
 
-Another part that is going to make copywriters scream internally (or out loud, I don’t judge). The headers need to be descriptive, not clever or branded. “How AI answer engines decide what to cite” is a better heading than “The intelligence behind our approach” if you want AI to find and use that section.
+<details class="deep-dive">
+<summary><h4>How should you write headings so AI can find each section?</h4></summary>
 
-#### Schema markup
+The headers need to be descriptive, not clever or branded. “How AI answer engines decide what to cite” is a better heading than “The intelligence behind our approach” if you want AI to find and use that section.
 
-All the schema — FAQPage, Article, Organization and HowTo schema, depending on your content type. This is the structured data layer that helps AI systems understand and trust your content. How you implement it depends on your CMS — this is one you want to tag-team with your developer or SEO specialist and make sure you’re maximizing it for AI optimizations, which might mean more schemas than you’d typically add per page.
+</details>
 
-One thing to be clear about: schema will not impact your traditional SEO or Google ranking; however, it will make your content machine-readable so AI can extract and cite it. That type of optimization means a lot in 2026, especially with FAQPage rich results being retired in May, so the value of schema migrated from earning a visual search feature to being eligible for AI citation at all.
+<details class="deep-dive">
+<summary><h4>Which schema markup helps AI understand your content?</h4></summary>
 
-#### Entity consistency
+All the schema — FAQPage, Article, Organization and HowTo schema, depending on your content type. This is the structured data layer that helps AI systems understand and trust your content.
+
+</details>
+
+<details class="deep-dive">
+<summary><h4>What is entity consistency, and why does AI check it?</h4></summary>
 
 Your brand name, description and services need to read the same way across every property. That means your website, LinkedIn company page, Google Business Profile and directory listings need to all match as closely as possible. At least the main points you mention, since we know each platform has different character counts and best practices. This is important because AI cross-references all of them and inconsistency won’t help.
 
-### Where Semrush fits and where it stops
+</details>
 
-If you already have the Semrush toolkit, with the info we’ve reviewed in this article, you will hopefully be able to look at the information it’s giving you in more granularity now. Take note of the side-by-side view of your[AI visibility and traditional SEO rankings](/blog/ai-citation-tracking-marketing-agencies).
+### What can Semrush tell you about AI visibility, and what can’t it?
 
-However, be mindful that it measures AI share of voice based on traditional search so it won’t show the grounding searches that AI uses to understand your brand for the specific problem(s) you exist to solve.
+If you already have the Semrush toolkit, with the info we’ve reviewed in this article, you will hopefully be able to look at the information it’s giving you in more granularity now. Take note of the side-by-side view of your [AI visibility and traditional SEO rankings](/blog/ai-citation-tracking-marketing-agencies).
 
-### Spyglasses
+However, be mindful that it measures AI share of voice based on traditional search so it won’t show you how AI actually understands your brand for the specific problem(s) you exist to solve.
 
-A dedicated AI visibility audit tool, Spyglasses provides a point-in-time audit with the complete view of how AI understands your brand, what grounding searches you’re absent from and how you compare to competitors. This info is gold because it becomes your list of what needs fixing.
+### What does a dedicated AI visibility tool show you?
 
-This is the tool that surfaced 31 grounding searches my client was absent from entirely — searches that Semrush doesn’t show.
+A dedicated AI visibility audit tool gives you a point-in-time audit with the complete view of how AI understands your brand, which sources it cites instead of you and how you compare to competitors. This info is gold because it becomes your list of what needs fixing.
 
-It’s also what showed 0% share of voice on their most important query while Semrush was showing 85%. I’m no mathematician, but I know that’s not anything close to the same equation.
+Most of these tools only collect data from the day you set up tracking, so set it up before you make any strategic decisions.
 
-If you want my top recommendation for you — but I know only less than 10% will do this part today? Run a Spyglasses audit before you do anything else in this guide. It’s worth the additional fee to your stack because the findings directly inform every step that follows — what to fix on your site, where you need to build presence, which platforms matter most for your specific brand. The audit is the literal map.
+### Why is your first AI visibility report only a baseline?
 
-### How to think about monitoring going forward
+The AI visibility report you run today becomes your baseline. Then set up a cadence of running a new audit — when you’ve made significant changes like new content is published, the site is restructured or you’ve expanded your presence to new platforms.
 
-The Spyglasses visibility report you run today becomes your AI visibility baseline. Then set up a cadence of running a new audit — when you’ve made significant changes like new content is published, the site is restructured or you’ve expanded your presence to new platforms.
+Nothing about this is a set-it-and-forget-it process. AI platforms are constantly evolving — updating their training data, changing their source weighting and shifting their citation behavior.
 
-Continue to use Semrush for your traditional SEO, and if you have the AI toolkit, continue to monitor the report and any new capabilities.
-
-Nothing about this is a set-it-and-forget-it process. AI platforms are constantly evolving — updating their training data, changing their source weighting and shifting their citation behavior. The marketers that build a monitoring foundation now, and evolve it with their knowledge and strategy, will become the new AI visibility experts because they’ll know when something changes and why. The marketers that don’t become students to this new area of search will be stripped of their “search expert” title in a few years (or sooner).
+<p class="back-to-steps"><a href="#steps">↑ Back to all six steps</a></p>
 
 ## STEP 3: MAP WHERE YOU EXIST OUTSIDE YOUR OWN SITE
+
+<div class="step-short">
+
+- AI builds your brand identity from everything written about you, including reviews, community forums, YouTube, press and directories.
+- Check each source and note where you’re missing or described in words you’d never use.
+
+</div>
 
 ### What is an AI brand identity?
 
@@ -145,77 +225,108 @@ This is the step that seems weird when you compare it to your current content st
 
 **AI doesn’t care about your conversion funnel.**
 
-When AI generates a response about your brand or your category, it isn’t going to your website to get the answer. It’s pulling from everywhere it can find you, whether you’re speaking or it’s your customer.
+When AI generates a response about your brand or your category, it isn’t only going to your website to get the answer. It’s pulling from everywhere it can find you, whether you’re speaking or it’s your customer.
 
-<SourceWeb />
+<details class="deep-dive">
+<summary><h3>Do Reddit and community forums affect how AI describes your brand?</h3></summary>
 
-Here’s the source pool worth auditing, one channel at a time.
+This is the one that surprises people most when they first start researching AI visibility. If your customers are talking about your category on Reddit, Houzz, industry-specific forums or professional communities, that is the content actively shaping how AI describes you. And you didn’t write one word of it.
 
-### Reddit and community forums
+And this isn't theoretical. On a recent audit, I watched AI pull threads from a category-specific community directly into its answers on comparison and cost questions — citing what real people said in a forum over anything the brand had published itself.
 
-This is the one that surprises people most when they first start researching AI visibility. On Perplexity specifically, Reddit drives as much as 46.7% of citations. If your customers are talking about your category on Reddit, Houzz, industry-specific forums or professional communities, that is the content actively shaping how AI describes you. And you didn’t write one word of it.
+</details>
 
-And this isn't theoretical. On a recent audit, I watched AI pull threads from a category-specific community directly into its answers on comparison and cost questions — citing what real people said in a forum over anything the brand had published itself. If your customers are talking about your category somewhere and you're not in that conversation, that conversation is still shaping how AI describes you.
+<details class="deep-dive">
+<summary><h3>Do product reviews affect AI visibility?</h3></summary>
 
-### Product reviews
+Depending on your category, Google reviews, G2, Capterra, Trustpilot and Amazon reviews greatly impact your AI identity.
 
-Depending on your category, Google reviews, G2, Capterra, Trustpilot and Amazon reviews greatly impact your AI identity. Remember the Libbey example from earlier? Their AI identity was built almost entirely from what customers wrote in reviews. It wasn’t taken from the brand copy or the photoshoots.
+</details>
 
-### YouTube
+<details class="deep-dive">
+<summary><h3>Does YouTube help AI visibility?</h3></summary>
 
-We are all underutilizing YouTube right now. An analysis of AI-cited YouTube content found that 40% of cited videos have fewer than 1,000 views. Video views and engagement do not predict citation — it’s a marketer’s dream!
+We are all underutilizing YouTube right now. Profound’s November 2026 data found 37.6% of the videos Google’s AI engines cite had fewer than 1,000 views. So a big view count isn’t the price of entry — it’s a marketer’s dream!
 
-A well-structured, long-form video that clearly answers a question your customer is asking will get cited by AI regardless of the views. Gemini in particular favors YouTube content because it’s a Google property.
+A well-structured, long-form video that clearly answers a question your customer is asking can get cited by AI regardless of its view count. Google’s AI engines lean on YouTube the hardest, since Google owns it. It’s the most-cited site in Google AI Overviews, and Gemini cites it nearly three times as often as ChatGPT does.
 
-### Wikipedia
+When I ran a med tech client’s 61 prompts through Gemini in October (through its API, with Google Search turned on), it pulled a YouTube video into its answer on 77% of them. Only 3% of the YouTube videos it used came from the brand’s own channel. The rest belonged to practices and specialists explaining the procedure on their own channels.
+
+</details>
+
+<details class="deep-dive">
+<summary><h3>Why does AI trust Wikipedia?</h3></summary>
 
 If your brand or category has a Wikipedia page, AI treats it as a high-trust source. Crazy, right?
 
-### Press mentions and news coverage
+</details>
+
+<details class="deep-dive">
+<summary><h3>Do press mentions help AI visibility?</h3></summary>
 
 Third-party sources offer credibility signals that AI weighs heavily, especially ChatGPT which draws from training data where journalism carries authority. So dust off that PR hat, or bring in the Communications team to strategize opportunities to increase your AI visibility.
 
-### Podcasts
+</details>
 
-Optimizing podcast transcripts for AI to read and cite. If you’re already recording them, this is the easiest addition to your strategy. If you’re not, might be time to buy that mic.
+<details class="deep-dive">
+<summary><h3>Can AI cite your podcast?</h3></summary>
 
-### Substack and newsletter content
+Optimizing podcast transcripts for AI to read and cite. If you’re already recording them, this is the easiest addition to your strategy.
 
-Subscription content is an emerging cited source, particularly on Perplexity as independent expert voices continue to grow and gain authority. LinkedIn newsletters contribute to your visibility but independent publishing platforms like Substack carry more citation weight because AI treats them as standalone publications. This is not a content type I have experience with, but have been thinking of digging into it for my own brand.
+</details>
 
-### Industry directories and listings
+<details class="deep-dive">
+<summary><h3>Does Substack or newsletter content get cited by AI?</h3></summary>
 
-If applicable, directories like Clutch, UpCity, ThomasNet for manufacturing and Capterra for software are heavily weighted third-party signals for the grounding queries that directly feed AI citations.
+Subscription content is an emerging cited source, particularly on Perplexity as independent expert voices continue to grow and gain authority. LinkedIn newsletters contribute to your visibility but independent publishing platforms like Substack carry more citation weight because AI treats them as standalone publications.
+
+</details>
+
+<details class="deep-dive">
+<summary><h3>Do industry directories and listings help AI visibility?</h3></summary>
+
+If applicable, directories like Clutch, UpCity, ThomasNet for manufacturing and Capterra for software are heavily weighted third-party signals that directly feed AI citations.
+
+</details>
 
 ### Where does your brand exist outside your own website?
 
 Go through each one and check. Search your brand name on Reddit. Look at what your reviews actually say (not just the star rating). Think about your YouTube presence and whether any of it is actually intentional and not just uploaded as a campaign afterthought. Find out if you’re listed on the directories that matter for your category.
 
-### How to utilize your external presence audit for your strategy
+That is where AI brand identities come from, and the truth is, you probably have some significant gaps.
 
-Going back to Libbey — a 183-year-old brand with reviews across platforms that date back to basically the start of the internet, historical mentions across community forums, and a widespread product listing presence (and the accompanying reviews) across platforms. Their AI identity isn’t built from their website when the internet has years of customer voice to draw from. The “budget-friendly” and “dishwasher safe” identity didn’t come from nowhere — it’s from the list above, which was built up over decades, without the marketing department’s involvement.
-
-That is where AI brand identities come from. While your brand may not be as extreme (because you’re probably not 183 years old), the truth is, you probably still have some significant gaps.
+<p class="back-to-steps"><a href="#steps">↑ Back to all six steps</a></p>
 
 ## STEP 4: PRIORITIZE BY PLATFORM BASED ON YOUR AUDIENCE
 
-### What is AI share of voice?
+<div class="step-short">
+
+- Every engine searches a different index and cites different sources, so visibility on one rarely transfers to another.
+- Start with the platforms you’re already closest to winning, then expand.
+
+</div>
+
+### Why doesn’t visibility on one AI platform carry over to another?
 
 “Optimizing for AI” isn’t one thing. Because nothing is ever easy, each platform has a different architecture, pulling from different source pools with different weight signals. What gets you cited on Perplexity might do nothing for your Gemini visibility.
 
-An analysis of 6.8 million citations found that only 11% of domains receive citations from both ChatGPT and Perplexity. Add Google AI Overviews into the mix and the overlap shrinks even further.
+When Orbit Media tracked 13,184 AI citations through August 2026, ChatGPT and Perplexity shared only 7.6% of their cited domains on one brand’s questions and 5.4% on another’s.
 
 Here’s what each one actually prioritizes:
 
-### Perplexity
+<details class="deep-dive">
+<summary><h3>What does Perplexity cite?</h3></summary>
 
-Reddit is the single most-cited domain across AI platforms (around 40% of citations in the most recent cross-platform analysis), and on Perplexity specifically that climbs as high as 46.7% of citations. Perplexity searches the live web for every query, which means freshness matters — new content can appear in Perplexity citations within days of publishing. It also cites roughly 13 sources per answer on average, which makes it the most generous platform for brands that aren’t household names.
+Reddit is the most-cited site on Perplexity, with 24.6% of the citations among its top 50 sources in Ahrefs’ November 2026 data. Perplexity searches the live web for every query, which means freshness matters — a July 2026 Seer Interactive study found 75% of the pages AI engines cite had been updated in the last year. It also cites a lot of sources, 19.2 per answer on average in Orbit Media’s data compared with 4.5 for ChatGPT, which makes it the most generous platform for brands that aren’t household names.
 
 If you publish consistently and your content is well-structured, Perplexity is likely where you’ll see traction first.
 
-### ChatGPT
+</details>
 
-Probably the most mainstream platform at this time, ChatGPT draws heavily from Wikipedia, Reddit and established publications. For real-time queries it uses Bing-powered search.
+<details class="deep-dive">
+<summary><h3>What does ChatGPT cite?</h3></summary>
+
+Probably the most mainstream platform at this time, ChatGPT draws heavily from Wikipedia, Reddit and established publications. In Ahrefs’ November 2026 data, Wikipedia took 10.1% of the citations among ChatGPT’s 50 most-cited sites and Reddit took 6.2%, with Consumer Reports and Walmart close behind. For real-time queries it uses Bing-powered search.
 
 Training data is essentially the internet snapshot that ChatGPT learned from before it was released — think of it as everything that existed and was publicly crawlable up to a certain point in time, weighted toward sources AI systems treat as authoritative, including Wikipedia, Reddit, publications and review platforms. ChatGPT draws from that snapshot when it talks about your brand, which is why what people have written about you historically matters as much as what you’re publishing today.
 
@@ -223,31 +334,64 @@ Where Perplexity rewards freshness, ChatGPT rewards what it already learned abou
 
 Think reviews, press mentions and directory listings — big money content in AI.
 
-### Gemini
+</details>
 
-Favors YouTube, because duh, they look out for their own family. Google owns YouTube, so if your brand has video content and optimized descriptions that answer questions your customers ask, Gemini is the platform most likely to surface it. Gemini also draws from its other owned platforms, including Google-indexed content and Google Business Profile data.
+<details class="deep-dive">
+<summary><h3>What does Gemini cite?</h3></summary>
 
-### Google AI Overviews and AI Mode
+Gemini favors YouTube more than most AI engines, because duh, Google looks out for its own family. In Ahrefs’ November 2026 data, YouTube took 6.3% of the citations among Gemini’s 50 most-cited sites, nearly three times its 2.3% share in ChatGPT. In my own client testing, Gemini pulled a YouTube video into its answer on 77% of the prompts (more on that in Step 3). Those two numbers measure different things. Mine counts the prompts where at least one video showed up, while Ahrefs counts YouTube’s slice of every citation.
 
-This is the most SEO-impacted AI presence because it requires your content to rank in the top 20 organic Google results before being considered for AI citation. If you’re not ranking organically, Google AI won’t cite you. This is the one place where your existing SEO investment has the most direct transfer to [AI visibility](/blog/answer-engine-optimization-guide).
+Gemini also draws from Google-indexed content and Google Business Profile data. But the most-cited site in Gemini is actually Reddit, at 29.9%, so don’t sleep on it here either.
 
-### How to prioritize AI platforms for your brand
+</details>
+
+<details class="deep-dive">
+<summary><h3>Where does Claude get its sources?</h3></summary>
+
+When Claude searches the web, it pulls from Brave’s search index, not Google’s or Bing’s. A September 2026 CompleteSEO study traced 1,481 queries and found 87.8% of the URLs Claude’s search tool retrieved were also in Brave’s top 10, compared with 45.6% for Google’s top 10. And Search Engine Land reported that Claude’s citations overlapped with ChatGPT’s in only 8% of cases. So your ChatGPT work doesn’t automatically carry over. Check whether your site shows up on brave.com for your category questions, and submit your sitemap through Brave’s webmaster tools.
+
+</details>
+
+<details class="deep-dive">
+<summary><h3>What do Microsoft Copilot and Bing cite?</h3></summary>
+
+Copilot is built into the Microsoft tools most corporate teams use every day, which makes it the AI assistant a lot of B2B buyers already have open at work. When it needs the web, Microsoft says Copilot pulls from the Bing search service, so your Bing presence is what Copilot has to work with. Bing’s own AI answer is a separate surface from Google’s. Most brands optimize for Google alone, so showing up well on Bing is an opening your competitors probably aren’t chasing. Microsoft also gives you data here that Google doesn’t. The AI Performance report in Bing Webmaster Tools shows how often your pages are cited in Copilot and Bing’s AI answers, plus the grounding queries that led to them.
+
+</details>
+
+<details class="deep-dive">
+<summary><h3>What do Google AI Overviews and AI Mode cite?</h3></summary>
+
+This is still the most SEO-connected AI presence, but ranking isn’t a hard gate. In Ahrefs’ November 2026 data, YouTube took 24.5% of the citations among the 50 most-cited sites in AI Overviews and Reddit took 18.1%, so your pages are competing with videos and community threads for those spots. Ranking helps a lot, and it’s no longer the whole story. This is still the one place where your existing SEO investment has the most direct transfer to [AI visibility](/blog/answer-engine-optimization-guide).
+
+</details>
+
+### Which AI platforms should your brand prioritize?
 
 You should be thinking about them all. In my opinion, it’s too early in the AI search game to be confident your audience isn’t using all of them. I know that’s not the answer anyone wants because it means more steps in the content optimization process, more platforms, more analytics to follow.
 
-That said, you can make some practical decisions based on your current content and your resources. A brand with an existing YouTube presence has a clear Gemini opportunity sitting there, so put the bow on that process by setting up your SOP for description optimization. A brand investing heavily in SEO already has infrastructure that transfers directly to Google AI Overviews. You might as well get the platforms you’re 80% of the way optimized for to 100%.
+That said, you can make some practical decisions based on your current content and your resources. A brand with an existing YouTube presence has a clear opportunity in Google’s AI engines sitting there, so put the bow on that process by setting up your SOP for description optimization. A brand investing heavily in SEO already has infrastructure that transfers directly to Google AI Overviews. You might as well get the platforms you’re 80% of the way optimized for to 100%.
+
+<p class="back-to-steps"><a href="#steps">↑ Back to all six steps</a></p>
 
 ## STEP 5: BUILD OR OPTIMIZE CONTENT FOR THE GAPS
 
-### Why you should audit existing content before creating anything new
+<div class="step-short">
 
-Please, listen to me when I say, do not publish new content before you update your current. Doing so is like publishing an article on a sinking foundation. Go back to your site audit from Step 2 and work through the content, adding definition blocks and FAQs, fix the headings, add additional schema, and ensure you have entity consistency across every property.
+- Fix your existing pages before you publish anything new.
+- Then pick the two or three outside sources where your audience is most active and you’re most absent.
+
+</div>
+
+### Why should you update existing content before creating anything new?
+
+Please, listen to me when I say, do not publish new content before you update your current. Doing so is like publishing an article on a sinking foundation. Go back to your site audit from Step 2 and work through the content, adding definition blocks and FAQs, fix the headings, add additional schema and ensure you have entity consistency across every property.
 
 I'll give you proof this works from inside an engagement. One client's strongest AI citations all traced back to a single library of well-structured support Q&A. It was getting pulled into AI answers on its own domain while the rest of the site went uncited. So we extended that proven structure into the categories that lacked it.
 
 This is the non-shiny work, and depending on how many pages your website has, it may require a lot of time and resources. But every day you leave an unstructured page live is another day AI has nothing clean to extract from it.
 
-### Then expand your presence outside your site
+### Where should you expand outside your own site?
 
 Once your foundation is solid, you build outward. Based on your external presence audit from Step 3, identify the two or three sources where you’re most absent and where your audience is most active.
 
@@ -255,66 +399,98 @@ Once your foundation is solid, you build outward. Based on your external presenc
 
 You can’t go into the office on a Monday and all of a sudden expand your content creation across new platforms. But, there are a few worth prioritizing:
 
-### YouTube
+<details class="deep-dive">
+<summary><h3>Should you make long-form YouTube videos or Shorts?</h3></summary>
 
-Long-form video content that directly answers customer questions is one of the biggest untapped AI visibility opportunities, and I know it's also a heavy lift. The good news is that structure matters more than production value. A video with a clear title, a keyword-rich description and content that answers one question will outperform a polished brand video for AI citation every single time. If long-form isn't realistic right now, an easy way in is to take the short-form videos you're already creating for social and publish them as YouTube Shorts.
+Long-form video content that directly answers customer questions is one of the biggest untapped AI visibility opportunities, and I know it's also a heavy lift. The good news is that structure matters more than production value. A video with a clear title, a keyword-rich description and content that answers one question is more likely to get cited than a polished brand video that doesn’t. In my client work, long-form videos get cited far more often than Shorts, so make the long-form video first, and cut the Shorts out of it as clips. Plus, social channels like Instagram are moving into long-form too (Instagram started testing horizontal videos up to 90 minutes in October), so an investment in long-form also helps your social strategy.
 
-### Reddit
+</details>
+
+<details class="deep-dive">
+<summary><h3>How can a brand show up on Reddit without it reading as marketing?</h3></summary>
 
 I know it seems crazy! Unless you’re a legit Reddit user, you probably only end up on the platform when you’re doing random research. Ding ding ding!!!
 
-If your customers are having conversations about your category on Reddit and you’re not mentioned in the threads or monitoring the conversation, you have a huge hole in your boat. The difficult part about this is, it doesn’t mean your typical brand posts on a social platform — it means showing up in the communities where your audience already is and contributing genuinely. Reddit users can sniff out marketing a mile away, so this has to be done delicately. Only a small category of brands can show up branded. For example, doing an audit for an automotive parts brand, their audience was asking Reddit for the part number of that brand they needed to fix something. THIS is the type of conversation a brand can step into and answer. But the typical brand needs more of an influencer-esque strategy — think advocates answering questions your audience has, doing so transparently but genuinely. This includes everything from CPG brands to healthcare and MedTech, which isn’t just launching another campaign. But the brands that figure out how to create an authentic Reddit presence in 2026 are going to have a citation advantage that is very hard to close later.
+If your customers are having conversations about your category on Reddit and you’re not mentioned in the threads or monitoring the conversation, you have a huge hole in your boat. The difficult part about this is, it doesn’t mean your typical brand posts on a social platform — it means showing up in the communities where your audience already is and contributing genuinely. Reddit users can sniff out marketing a mile away, so this has to be done delicately. Only a small category of brands can show up branded. For example, doing an audit for an automotive parts brand, their audience was asking Reddit for the part number of that brand they needed to fix something. THIS is the type of conversation a brand can step into and answer. But the typical brand needs more of an influencer-esque strategy — think advocates answering questions your audience has, doing so transparently but genuinely. This includes everything from CPG brands to healthcare and MedTech, which isn’t just launching another campaign. The brands that build an authentic Reddit presence in 2027 will have a citation advantage that gets harder to close every month.
 
-### Third-party directories and review platforms
+I can show you what that looks like now. For a healthcare client, we built an advocate program where advocates answer people’s questions on Reddit in their own names, transparently. Within a few months, AI engines were citing the threads our advocates answered across the questions we track. A brand can’t buy that kind of presence with a campaign.
+
+</details>
+
+<details class="deep-dive">
+<summary><h3>Which directories and review platforms does AI cite?</h3></summary>
 
 The unsexy platforms really are king in AI, like Clutch, UpCity, G2, Capterra and ThomasNet, depending on your category. Having another third-party platform full of detailed reviews that use specific service language makes a huge difference.
 
-### Press and earned media
+</details>
+
+<details class="deep-dive">
+<summary><h3>Does earned media help ChatGPT cite you?</h3></summary>
 
 Clutch your pearls because one industry publication mention can carry more ChatGPT citation weight than a hundred blog posts on your own domain. If PR hasn’t been part of your strategy, AI visibility is a new reason to call in the Comms team.
 
-### When a content gap looks like a product problem
+</details>
+
+### What if AI says a competitor’s product is better?
 
 I had a client losing a head-to-head comparison across AI platforms, and the easy assumption would be that the competitor's product is just better, but it isn’t. The AI answers were leaning on one old forum thread and a lot of repeated hearsay, while the things that actually made the client's product competitive had never been written down anywhere AI could find them. The product isn’t the problem — it’s the missing content that is. AI was simply repeating a perception the brand has never countered with content it could actually cite. It’s a problem that’s easy to fix, but only if you diagnose it correctly.
 
-### Why Reddit is now a legitimate content strategy channel
+### Is Reddit a legitimate content strategy channel now?
 
 None of us thought we’d be building Reddit strategies two years ago, but those of us who start truly integrating it into the strategy are going to be thankful in a year.
 
-Choosing the right mix of channels for your brand to start investing in depends entirely on your category, audience and where they actually spend time. There isn’t a playbook for this yet, and if anyone tries to sell you one, it’ll be outdated within a month because the landscape is changing so fast.
+Choosing the right mix of channels for your brand to start investing in depends entirely on your category, audience and where they actually spend time. There isn’t a playbook for this yet, and if anyone tries to sell you one, it’ll be outdated within a month because the platforms are changing so fast.
 
 Use the audience intelligence work from Step 1 to inform every decision you make in this step. What your customers are actually saying, where they’re saying it and what questions they’re asking — that’s your AI visibility content strategy.
 
+<p class="back-to-steps"><a href="#steps">↑ Back to all six steps</a></p>
+
 ## STEP 6: SET UP MONITORING SO YOU’RE NOT FLYING BLIND
 
-Most brands are completely blind to what AI is saying about them because the people expected to provide that answer are just people like you and me, trying to navigate this marketing landscape in real time.
+<div class="step-short">
+
+- Your first audit is the baseline, and daily tracking shows you the patterns.
+- Report recurring sources and distinct counts, and re-run the full audit after big changes or once a quarter.
+
+</div>
+
+Most brands are completely blind to what AI is saying about them because the people expected to provide that answer are just people like you and me, trying to figure out this new kind of search in real time.
 
 You already have the tools from Step 2. This step is about turning them from a one-time diagnostic into ongoing infrastructure, because a single audit is a snapshot and AI platforms don't sit still.
 
-### Build your baseline
+### What should your AI visibility baseline include?
 
-The Spyglasses audit from Step 2 is now your AI visibility baseline. Document the share of voice numbers, the grounding searches you're absent from and the competitor comparison. Save the report somewhere your whole team can access, because you'll be comparing against it every time you run the audit again.
+The AI visibility audit from Step 2 is now your baseline. Document the share of voice numbers, the sources AI cites instead of you and the competitor comparison. Save the report somewhere your whole team can access, because you'll be comparing against it every time you run the audit again.
 
 If you're using the Semrush AI Toolkit alongside it, baseline that too. Your AI share of voice and the side-by-side comparison with your traditional SEO rankings are going to move at different speeds over time, and watching both gives you a more complete picture of what's actually working.
 
 And be sure to track whether your citations are converting because citation volume and referral traffic move independently. You can stay flat on the number of times you're cited and still see AI-referred traffic climb, which means the citations you already have are doing more work. If you only watch the citation count, you'll miss the signal that actually tells you AI is becoming a real traffic channel for you.
 
-### When to re-run the audit
+The platforms are starting to hand you some of this data themselves, too. In November OpenAI opened a beta called Businesses in ChatGPT, where a verified business can see how often it’s mentioned in ChatGPT and how many clicks it gets over the last 28 days. It only covers ChatGPT, and it shows you whether your mentions moved but not which prompts or which competitors were involved, so it doesn’t replace the audit.
 
-You don't necessarily need this to be a monthly report. A full audit makes sense when something material has changed:
+### How do you read AI visibility data without fooling yourself?
+
+AI citations move around a lot more than the brands AI recommends. In a [November 2026 Spyglasses study](https://research.spyglasses.io/articles/ai-sources-vs-shortlist) of B2B software questions, a vendor on the shortlist showed up again in another run of the same prompt 64% to 81% of the time, depending on the platform. A third-party site cited in one run was cited again only 19% to 46% of the time. So the list of sources you pull on a Tuesday can look very different by Thursday, even when the brands in the answer barely change.
+
+Two habits to keep your tracking honest:
+
+- **Report patterns, not one day.** Look for the sources that keep coming back across weeks of tracking, not the list from the day you happened to check.
+- **Count distinct things, not raw hits.** “169 citations” sounds amazing until you realize it’s the same tracked prompts re-running over and over. I report how many prompts you’re cited on, how many pages or threads get cited and how many days you were cited out of the days tracked. Those numbers mean something to a leadership team.
+
+### When should you re-run an AI visibility audit?
+
+The best tracking should run every day, because citations shift from one day to the next and a weekly spot check misses most of that movement. How often you report on it (weekly, bi-weekly or monthly) depends on how fast your category moves. The full audit is the bigger lift, where you rebuild the prompt set and re-check the site, and that’s the part you re-run when something material changes:
 
 - You've published a significant batch of new content or restructured a major section of your site
 - You've expanded your presence onto a new platform (YouTube, Reddit, a new directory)
 - You've repositioned the brand or launched a new product or service category
 - It's been a quarter since your last audit regardless of what else has happened, because the platforms themselves keep evolving
 
-### Why this can't be set-it-and-forget-it
+### Why can’t AI visibility be set-it-and-forget-it?
 
 AI platforms are constantly evolving. They update their training data, change how they weight sources and shift their citation behavior with each model update. A Reddit source that was dominant in Perplexity six months ago might carry less weight today. A citation pattern that worked on ChatGPT in January could look different after a model update in April.
 
-The marketers that build a monitoring foundation now, and evolve it alongside the platforms, become the new AI visibility experts because they actually know when something changes and why. The marketers that treat AI visibility as a one-time project will get stripped of their "search expert" title in a few years (or sooner).
-
-### What this looks like a few months in
+### What does AI visibility work look like a few months in?
 
 When I started working with a med tech client, they had the frustrating issue of AI knowing who they were, but when you looked at where the citation pointed, it went to third-party sites, directory pages — basically anywhere but the brand's own domain. They owned the category in AI's mind but had zero control over the content being cited.
 
@@ -324,7 +500,17 @@ One evergreen page we retrofitted with schema saw a 450% increase in how often A
 
 While I don’t believe anyone can guarantee specific results with how fast the AEO/GEO space is moving, you can structure everything so the probability moves in your brand’s favor — then you get to watch what happens and learn from what actually worked.
 
-## THE PROCESS THAT TIES IT ALL TOGETHER
+<p class="back-to-steps"><a href="#steps">↑ Back to all six steps</a></p>
+
+## WHAT SHOULD YOU WATCH IN AI VISIBILITY IN 2027?
+
+Nobody can tell you exactly what 2027 holds for AI search. These are three things I’ll be digging into further and building into audits where they apply:
+
+- **AI agents that shop for your buyers.** Assistants are starting to compare and purchase on a shopper’s behalf, which means price, stock and product details need to be readable by a machine, not just pretty for a person. I wrote about [what agentic commerce means for different kinds of brands](/blog/agentic-commerce-by-brand-type).
+- **First-party data from the platforms.** Businesses in ChatGPT is the first real look inside one engine. I expect more of these, and the brands that already have a baseline will be the ones who can actually read them.
+- **Copilot and Bing for B2B.** If your buyers work inside Microsoft tools all day, that’s where a lot of their AI questions are happening, and most of the industry is still only checking Google.
+
+## HOW DOES THE AI INTELLIGENCE LOOP TIE IT ALL TOGETHER?
 
 Congrats if you’ve made it this far in the process, because I know it’s a bit overwhelming. We’re not talking about a plugin you install or one more line on the checklist. It’s a NEW workstream that runs alongside everything your marketing team is already doing.
 
@@ -343,12 +529,31 @@ You translate what you find into the strategy — not what your next blog topic 
 
 You activate — fix the foundation, expand your presence and create content that AI can actually extract and use. You show up in the places AI looks, not just the places your marketing department has always looked.
 
-And then you monitor — more often than your monthly check-in for the analytics report. AI platforms are constantly evolving, citation behavior is shifting and the competitive landscape in AI search can shift within a week. The monitoring loop feeds back into the intelligence step and the process starts again.
+And then you monitor — more often than your monthly check-in for the analytics report. AI platforms are constantly evolving, citation behavior is shifting and who AI recommends in your category can change within a week. The monitoring loop feeds back into the intelligence step and the process starts again.
 
-The brands that win AI visibility in the next few years won’t be the ones that did one audit and published ten new blog posts. They’ll be the ones that got in the trenches and built an ongoing function — a strategy that evolves WITH the landscape because someone on the team is paying attention.
+The brands that win AI visibility in the next few years won’t be the ones that did one audit and published ten new blog posts. They’ll be the ones that got in the trenches and built an ongoing function — a strategy that evolves WITH the platforms because someone on the team is paying attention.
 
 That’s the work of AI visibility. It is exhausting, unless you love a good ol’ rabbit hole to go down like I do.
 
 My biggest piece of advice is to figure it out now, while most of your peers are still treating AI visibility as a future problem. That’s an advantage for your brand, and for you in the job market.
 
 **Now go on grasshoppers, go optimize!**
+
+## Sources
+
+- LSX Partners client data, med tech client: Gemini prompt test through the Gemini API with Google Search grounding (61 prompts, 2 runs, October 2026).
+- [Ahrefs, "The 50 Most-Cited Websites in Perplexity"](https://ahrefs.com/blog/most-cited-domains-perplexity/) (November 2026 data) — Reddit at 24.6% mention share among Perplexity's top 50 cited sources.
+- [Ahrefs, "The 50 Most-Cited Websites in Google AI Overviews"](https://ahrefs.com/blog/most-cited-domains-ai-overviews/) (November 2026 data, US) — YouTube at 24.5% and Reddit at 18.1% mention share among the top 50 cited sources.
+- [Ahrefs, "The 50 Most-Cited Websites in ChatGPT"](https://ahrefs.com/blog/most-cited-domains-in-chatgpt/) (November 2026 data, US) — Wikipedia at 10.1%, Reddit at 6.2% and YouTube at 2.3% mention share among the top 50 cited sources.
+- [Ahrefs, "The 50 Most-Cited Websites in Gemini"](https://ahrefs.com/blog/most-cited-domains-gemini/) (November 2026 data, US) — Reddit at 29.9%, Wikipedia at 8.6% and YouTube at 6.3% mention share among the top 50 cited sources.
+- [Orbit Media, "I Tracked 13,184 AI Citations Across 4 LLMs"](https://www.orbitmedia.com/blog/ai-citation-sources/) (data through August 23, 2026) — 7.6% and 5.4% domain overlap between ChatGPT and Perplexity; 19.2 sources per Perplexity answer, 4.5 per ChatGPT answer.
+- [Seer Interactive, "Content Recency's Impact on AI Visibility in 2026"](https://www.seerinteractive.com/blog/study-content-recencys-impact-on-ai-visibility-in-2026) (July 24, 2026) — 75% of pages cited by LLMs were updated in the last year.
+- [Profound, "YouTube is the most cited domain in Google AI Overviews and AI Mode"](https://www.tryprofound.com/blog/youtube-is-the-most-cited-domain-in-google-ai-overviews-and-ai-mode) (November 24, 2026) — 37.6% of videos cited by Google's AI engines under 1,000 views.
+- [CompleteSEO, "Nearly nine in ten URLs Claude retrieves are in Brave's top 10"](https://completeseo.com/claude-web-search-runs-on-brave/) (September 1, 2026) — 1,481 queries; 87.8% Brave top 10 vs 45.6% Google top 10.
+- [Search Engine Land, Claude visibility and Brave Search rankings](https://searchengineland.com/claude-visibility-brave-search-rankings-480053) (June 2026) — 8% overlap between Claude and ChatGPT citations.
+- [Spyglasses Research, "Sources change far more than the shortlist"](https://research.spyglasses.io/articles/ai-sources-vs-shortlist) (November 3, 2026) — shortlist repeat rate 64–81%, third-party source repeat rate 19–46%.
+- [Microsoft Learn, "Data, privacy, and security for web search in Microsoft Copilot and Microsoft Copilot Chat"](https://learn.microsoft.com/en-us/copilot/plan/manage-public-web-access) — Copilot fetches web information from the Bing search service.
+- [Bing Webmaster Blog, "Introducing AI Performance in Bing Webmaster Tools Public Preview"](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/) (February 2026) — citations across Microsoft Copilot and Bing's AI summaries, with grounding queries.
+- [Storyboard18, "Instagram takes on YouTube"](https://www.storyboard18.com/digital/instagram-takes-on-youtube-adam-mosseri-reverses-years-of-resistance-to-test-long-form-videos-113426.htm) (October 27, 2026) — Instagram testing horizontal long-form videos up to 90 minutes.
+- [Brave Search, "Brave Search Crawler"](https://search.brave.com/help/brave-search-crawler) — how Brave's crawler identifies itself and which permissions it follows.
+- [Cloudflare, "Content Independence Day"](https://blog.cloudflare.com/content-independence-day-ai-options/) — AI bot categories and the September 15, 2026 default for new domains.
