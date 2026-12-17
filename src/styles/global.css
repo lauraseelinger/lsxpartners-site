@@ -98,6 +98,8 @@ strong { font-weight: 600; }
 .post--sectioned .post-section > h2:first-child { border-top: 0; margin-top: 0; padding-top: 0.3rem; }
 .post__body h2 strong, .post__body h3 strong { font-weight: inherit; }
 .post__body h3 { font-family: var(--font-heading); font-size: 1.35rem; color: var(--rust); margin-top: var(--space-4); }
+/* Long question-style headings fill the line instead of splitting into two balanced half-width lines. */
+.post__body :is(h2, h3, h4) { text-wrap: pretty; }
 
 /* Collapsible reference block for long guides: <details class="deep-dive"><summary><h3>…</h3></summary> … </details>.
    The heading stays a real h3/h4 inside <summary> so the outline and AI extraction keep it. */
